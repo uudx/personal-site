@@ -1,0 +1,25 @@
+flowchart TD
+  subgraph pages["The same seven pages exist in each language folder (identical file names)"]
+    home["Home<br/>index.html"]
+    edu["Education<br/>education.html"]
+    learn["Learning<br/>learning.html"]
+    beyond["Beyond class<br/>beyond.html"]
+    proj["Projects<br/>projects.html"]
+    plans["Plans<br/>plans.html"]
+    contact["Contact<br/>contact.html"]
+  end
+  root["index.html<br/>language chooser (no JS needed)"]
+  nf["404.html<br/>multilingual error page"]
+  kk["/kk/  Қазақша"]
+  ru["/ru/  Русский"]
+  en["/en/  English"]
+  priv["Privacy statement<br/>(section of contact)"]
+  a11y["Accessibility note<br/>(section of contact)"]
+  root --> kk
+  root --> ru
+  root --> en
+  kk --> pages
+  ru --> pages
+  en --> pages
+  contact --> priv
+  contact --> a11y

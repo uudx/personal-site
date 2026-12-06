@@ -1,0 +1,11 @@
+sequenceDiagram
+  participant V as Visitor
+  participant P as Contact page + main.js
+  participant M as Visitor's mail app
+  V->>P: fill in the form, press<br/>"Create email draft"
+  P->>P: validate lengths, e-mail pattern, consent
+  P-->>V: invalid: localized errors, focus first field
+  P->>P: decode obfuscated address (base64)
+  P->>M: open mailto: draft (subject, body)
+  M-->>V: draft shown, visitor sends it
+  Note over V, M: No request leaves the page and nothing is stored on the website.

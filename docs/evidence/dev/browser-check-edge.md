@@ -2,7 +2,7 @@
 
 - Browser: Edg/158.0.4370.61
 - Target: http://localhost:4173
-- Run at: 2026-12-06T20:21:33.790Z (95 s)
+- Run at: 2026-12-06T20:43:33.074Z (104 s)
 - Tool: tools/browser-check.mjs
 
 | Check | Assertions | Passed | Failed |

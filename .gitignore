@@ -2,6 +2,7 @@
 dist/
 release/
 docs/_build/
+submission/
 
 # local tooling config
 .claude/

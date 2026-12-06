@@ -1,0 +1,15 @@
+sequenceDiagram
+  participant V as Visitor
+  participant B as Browser (page + main.js)
+  participant H as Static host
+  V->>B: open the site address
+  B->>H: GET /
+  H-->>B: index.html (language chooser)
+  B->>B: read saved language, else navigator.languages
+  B->>H: GET /ru/index.html (location.replace)
+  H-->>B: pre-rendered Russian page
+  V->>B: click KK in the language switch
+  B->>B: save lang=kk in localStorage
+  B->>H: GET /kk/index.html (same page id)
+  H-->>B: pre-rendered Kazakh page
+  Note over V, H: Without JavaScript the chooser and the switch are plain links: nothing is lost, only the memory.

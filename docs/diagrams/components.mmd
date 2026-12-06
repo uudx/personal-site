@@ -1,0 +1,28 @@
+flowchart LR
+  subgraph src["Source (single source of truth)"]
+    content["src/content<br/>kk.json  ru.json  en.json"]
+    config["site.config.json<br/>pages, languages, contact"]
+    templates["src/templates<br/>layout, pages, html, icons"]
+    assets["src/assets + static<br/>CSS, JS, images, .htaccess"]
+  end
+  subgraph run["Run time (visitor browser + host)"]
+    host["Apache static host<br/>HTTPS, headers, 404"]
+    pages["Pre-rendered pages<br/>kk / ru / en"]
+    js["main.js (optional)<br/>menu, filter, form"]
+    store["localStorage<br/>language only"]
+    mail["Visitor's mail app<br/>mailto: draft"]
+  end
+  build["build.mjs<br/>parity + release gate"]
+  tests["tests/ (node --test)<br/>24 automated checks"]
+  dist["dist/<br/>33 static files"]
+  content --> build
+  config --> build
+  templates --> build
+  assets --> build
+  build -->|writes| dist
+  tests -.->|verify| dist
+  dist -->|upload (FTP)| host
+  host -->|serves| pages
+  pages -->|loads| js
+  js -->|remember lang| store
+  js -->|opens| mail

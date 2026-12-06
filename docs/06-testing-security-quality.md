@@ -1,0 +1,141 @@
+# 6. Testing, security and quality improvement (Task 6)
+
+## 6.1 Strategy
+
+Four layers, cheapest first. All results below are produced by running the checks, not typed in.
+
+1. **Automated checks in Node** (`npm test`, `T-xx`): build the site into a temporary folder and verify structure, translations, links, accessibility markup, contrast of the design tokens, security policy, privacy, performance budget, release gate, preview server and the documentation converter. {{meta:testsPassed}} of {{meta:testsTotal}} tests passed in the run that produced this report.
+2. **Real-browser checks** (`tools/browser-check.mjs`, `BC-xx`): headless Edge and Chrome driven through the DevTools protocol with real device emulation, real mouse clicks and real key presses.
+3. **Manual checks** (`M-xx`): in-page contrast audit and the learning filter were done interactively; the usability test with another person and the screen-reader walkthrough are still to be done by the student.
+4. **Deployed-site checks** (`D-xx`): `tools/check-deployed.mjs`, `tools/browser-check.mjs` and a real phone against the public URL; pending until the upload.
+
+## 6.2 Requirements traceability: acceptance criterion to test to result
+
+| AC | Requirement | Test(s) | Result |
+|---|---|---|---|
+| AC-01 | FR-08, FR-11 | T-17, T-04, BC-01 (Edge, Chrome) | {{all:T-17,T-04,BC-01@edge,BC-01@chrome}} |
+| AC-02 | FR-08 | T-05, BC-03 (Edge, Chrome) | {{all:T-05,BC-03@edge,BC-03@chrome}} |
+| AC-03 | FR-08 | T-17, T-05 | {{all:T-17,T-05}} |
+| AC-04 | FR-09, NFR-02 | T-06 | {{all:T-06}} |
+| AC-05 | FR-02..FR-07, NFR-08 | T-02, T-03 | {{all:T-02,T-03}} |
+| AC-06 | FR-03 | M-03 | {{all:M-03}} |
+| AC-07 | NFR-01 | BC-01 (Edge, Chrome), BC-06 (Edge, Chrome) | {{all:BC-01@edge,BC-01@chrome,BC-06@edge,BC-06@chrome}} |
+| AC-08 | FR-09, NFR-01 | BC-02 (Edge, Chrome) | {{all:BC-02@edge,BC-02@chrome}} |
+| AC-09 | NFR-01, NFR-03 | BC-01 (Edge, Chrome) | {{all:BC-01@edge,BC-01@chrome}} |
+| AC-10 | NFR-02, NFR-03 | BC-04 (Edge, Chrome), T-08 | {{all:BC-04@edge,BC-04@chrome,T-08}} |
+| AC-11 | NFR-03 | T-08 | {{all:T-08}} |
+| AC-12 | NFR-03 | T-09, M-04 | {{all:T-09,M-04}} |
+| AC-13 | FR-13 | T-13 | {{all:T-13}} |
+| AC-14 | FR-10 | BC-05 (Edge, Chrome), T-14 | {{all:BC-05@edge,BC-05@chrome,T-14}} |
+| AC-15 | FR-10 | BC-05 (Edge, Chrome), T-14 | {{all:BC-05@edge,BC-05@chrome,T-14}} |
+| AC-16 | NFR-04 | T-11 | {{all:T-11}} |
+| AC-17 | NFR-07 | T-16, T-19 | {{all:T-16,T-19}} |
+| AC-18 | NFR-07, NFR-08 | T-03, T-19 | {{all:T-03,T-19}} |
+| AC-19 | NFR-07 | T-01, T-18, T-22 (one per test file) | {{all:T-01,T-18,T-22}} |
+| AC-20 | NFR-05 | T-10 | {{all:T-10}} |
+| AC-21 | NFR-05 | T-15 | {{all:T-15}} |
+| AC-22 | FR-12 | T-17, T-18, D-01 | {{all:T-17,T-18,D-01}} |
+| AC-23 | NFR-05 | D-01, D-02, D-03 | {{all:D-01,D-02,D-03}} |
+| AC-24 | NFR-06 | T-12 | {{all:T-12}} |
+| AC-25 | usability | M-01 | {{all:M-01}} |
+
+AC-22 and AC-23 are PENDING only because of the deployed-site checks; AC-25 is pending because it needs a second person. Nothing is marked PASS without having been executed.
+
+## 6.3 Executed tests by category (the assignment asks for at least 12)
+
+| Category | Tests | Result |
+|---|---|---|
+| Navigation | T-06, BC-02 (Edge, Chrome) | {{all:T-06,BC-02@edge,BC-02@chrome}} |
+| Three-language switching | T-05, T-17, BC-03 (Edge, Chrome) | {{all:T-05,T-17,BC-03@edge,BC-03@chrome}} |
+| Responsive layouts | BC-01: 5 widths (320, 375, 768, 1024, 1280 px) x 3 languages x 7 pages = 105 pages, per browser | {{all:BC-01@edge,BC-01@chrome}} |
+| Links and resources | T-07 (every internal link, asset and anchor of all built pages) | {{all:T-07}} |
+| Forms | T-14, BC-05 (empty submit, localized errors, valid submit builds a `mailto:` draft, in all 3 languages) | {{all:T-14,BC-05@edge,BC-05@chrome}} |
+| Accessibility | T-08, T-09, BC-04, M-04 | {{all:T-08,T-09,BC-04@edge,BC-04@chrome,M-04}} |
+| Browser compatibility | BC-01..BC-06 in Microsoft Edge 158 and Google Chrome 158 (both Chromium; Firefox and Safari not available) | {{all:BC-06@edge,BC-06@chrome}} |
+| Error handling | T-17 (404 page), T-18 (preview server: malformed URLs, traversal, redirects) | {{all:T-17,T-18}} |
+| Security and privacy | T-10, T-11, T-15 | {{all:T-10,T-11,T-15}} |
+| Performance | T-12 | {{all:T-12}} |
+| Release safety | T-16, T-19 | {{all:T-16,T-19}} |
+| Deployed site | D-01, D-02, D-03 | {{all:D-01,D-02,D-03}} |
+
+### Real-browser results (assertions passed / total)
+
+| Check | What it asserts | Edge | Chrome |
+|---|---|---|---|
+| BC-01 | no horizontal scroll (measured against the requested width), correct `lang`, script active, one `h1`, no broken image, no control below 24 x 24 px, no console error or CSP violation | {{result:BC-01@edge}} | {{result:BC-01@chrome}} |
+| BC-02 | menu closed at start, real click opens it and changes the label, Escape closes it and returns focus | {{result:BC-02@edge}} | {{result:BC-02@chrome}} |
+| BC-03 | real click on each language link from every page lands on the same page in the other language | {{result:BC-03@edge}} | {{result:BC-03@chrome}} |
+| BC-04 | first Tab focuses the skip link, Enter moves focus into `main` | {{result:BC-04@edge}} | {{result:BC-04@chrome}} |
+| BC-05 | empty submit shows 4 localized errors and a summary; valid submit produces a `mailto:` draft | {{result:BC-05@edge}} | {{result:BC-05@chrome}} |
+| BC-06 | all pages in light and dark scheme load without console errors or CSP violations | {{result:BC-06@edge}} | {{result:BC-06@chrome}} |
+
+Raw output: `docs/evidence/dev/browser-check-edge.md`, `browser-check-chrome.md`. A negative control was run to prove that the overflow probe can fail (a 1500 px element was injected on purpose and detected); see defect DEF-08.
+
+### All automated tests of this run
+
+{{testtable}}
+
+### Screenshots (draft content, placeholders visible)
+
+{{screens:dev}}
+
+## 6.4 Defects found and corrected
+
+| ID | Defect | Found by | Root cause | Correction and re-test |
+|---|---|---|---|---|
+| DEF-01 | Browser blocked the only inline script (policy violation in the console) | opening the first build in the browser | the snippet contained quotes that the escaping template turned into `&#39;`, so its SHA-256 no longer matched the policy | inline snippet is emitted with `raw()`; `T-10` now requires the exact snippet; console clean in `BC-01`, `BC-06` |
+| DEF-02 | Desktop navigation wrapped onto two rows at 1024 px | resizing the browser | seven Kazakh/Russian links need about 1090 px | breakpoint moved to 72 rem, link padding reduced; re-tested at 1024 and 1280 px (`BC-01`) |
+| DEF-03 | Footer "last updated" showed the previous day | reading the footer after midnight local time | date taken from UTC | local calendar date used; footer shows 2026-12-07 on the screenshots |
+| DEF-04 | Consent checkbox measured 22.4 px, below the 24 px minimum of WCAG 2.2 | in-page audit | default checkbox size | set to 1.6 rem (25.6 px); `BC-01` asserts the minimum for every control |
+| DEF-05 | Mobile header wrapped onto two rows at 375 px | browser at 375 px | brand name, language switch and menu button did not fit | brand name hidden below 26 rem, menu button icon-only below 23 rem (still labelled); verified at 320 and 375 px |
+| DEF-06 | Build failed with "Unexpected token" on `site.config.json` | running the build | a Windows shell command re-saved the file with a byte-order mark | JSON reader made BOM-tolerant (later made explicit, finding R-09) |
+| DEF-07 | Four of the first 17 tests failed for test-code reasons | first test run | `<header>` inside `main` was counted as the site header; CSP regex ran on an escaped attribute; phone regex matched an ISO date and SVG path numbers; wrong field order assumed | tests corrected; suite green |
+| DEF-08 | Browser-check overflow probe could not fail on emulated phones | negative control (inject a 1500 px element) | the browser widens the layout viewport on overflow, so `scrollWidth > innerWidth` was never true | probe compares against the requested width; negative control now detects it; both browsers re-run |
+| DEF-09 | Evidence screenshots in "light" were dark and mobile shots were cropped | looking at the first screenshots | headless Edge ignored the colour-scheme flag and enforces a minimum window width | screenshots now use DevTools device emulation (true 375 px, forced scheme) |
+
+The agentic code-review findings R-01..R-10 are listed in chapter 7.
+
+## 6.5 Remaining quality notes
+
+* `axe-core` or Lighthouse were **not** run: loading an external audit script into the pages was blocked by the working environment and would contradict the site's own policy; the custom in-page audit (`M-04`) and the automated markup tests replace it. The student should run Lighthouse in Chrome on the public URL and attach the report.
+* Browser compatibility covers two Chromium browsers only.
+* The client-side script has no unit tests; its behaviour is covered by the real-browser checks (review finding R-10, partly applied).
+
+## 6.6 Security and dependability review
+
+| Topic | Review | Status |
+|---|---|---|
+| HTTPS | the release build requires an `https://` site address; release pages upgrade `http:` to `https:` with a script; an optional redirect rule is prepared (commented) in `.htaccess`; mixed content is checked by `D-01` | **pending**: needs the deployed site |
+| Input validation | the only input is the contact form: length limits, e-mail pattern, consent, line breaks removed from subject and name, `encodeURIComponent` for the draft; it never reaches a server, so there is no injection surface; content files are escaped by the template (`T-15`) | done |
+| Secret handling | no secrets exist in the repository (pattern scan of 46 tracked files: 0 hits); `.gitignore` excludes `.env*` and key files; FTP and hosting passwords are never stored in the project; the package contains no passwords | done |
+| Authentication | none, by design. Threat model below | done |
+| Policy and headers | CSP in a `<meta>` and as a header; `X-Content-Type-Options`, `X-Frame-Options: DENY`, `Referrer-Policy`, `Permissions-Policy` in `.htaccess` inside `<IfModule>` so an unsupported directive cannot break the site | done (header delivery to be confirmed by `D-01`) |
+| Graceful failure | custom multilingual 404; the whole site works without JavaScript; blocked `localStorage` is caught; clipboard failure falls back to selecting the text; the `.htaccess` file is conservative and has a documented "delete it if the host answers 500" fallback; the build fails loudly with explanations instead of publishing something half-finished | done |
+| Backup of source files | full history in git ({{meta:commits}} commits), `02_Source.zip` made by `git archive`, and a remote copy once the student pushes to GitHub; the uploaded `dist/` can always be regenerated | **push to GitHub pending** |
+
+**Threat model (no authentication).** Assets: the student's identity and reputation, visitors' browsers, the student's hosting, e-mail and GitHub accounts. There is no login, so there is no session or credential store to attack on the site itself.
+
+| Threat | Control |
+|---|---|
+| Script injection through content (XSS) | escaping template; CSP without `unsafe-inline`; no `innerHTML` in the script (`T-10`) |
+| Compromised third-party script, font or CDN | none used; `default-src 'none'` |
+| Clickjacking | `frame-ancestors 'none'` and `X-Frame-Options: DENY` (headers only) |
+| E-mail harvesting and spam | address not in the HTML; click-to-reveal; the form sends nothing |
+| Leakage through photo metadata | metadata removed; `T-11` |
+| Takeover of the hosting, FTP or e-mail account | unique strong passwords and two-factor authentication (owner action), FTP credentials never committed |
+| Defacement through the host | source is backed up, the site can be re-uploaded from `dist/`; cannot be prevented on free hosting |
+| Downgrade to HTTP, mixed content | https-only release build and links; `D-01` checks resources |
+| Path traversal or crash of the preview server | fixed after review (R-01, R-02), regression tests `T-18` |
+
+## 6.7 Manual user testing protocol with another person (M-01)
+
+Procedure: choose one classmate or friend who has not seen the site; give them the public URL on their own phone and let them work without help; observe and write down remarks; do not explain the interface.
+
+| Task | Success criterion | Result | Time | Remarks and problems |
+|---|---|---|---|---|
+| 1 Open the site and switch the language to Kazakh | reaches the Kazakh page | PENDING | | |
+| 2 Find the name of the previous school | finds it in under 60 s | PENDING | | |
+| 3 Open the menu on the phone and go to Projects | menu used without help | PENDING | | |
+| 4 Fill the contact form and create an e-mail draft | draft opens, or errors are understood | PENDING | | |
+
+Corrections made after the test (to be completed): none yet.

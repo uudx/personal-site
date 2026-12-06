@@ -2,7 +2,7 @@
 
 - Browser: Chrome/158.0.8127.108
 - Target: http://localhost:4173
-- Run at: 2026-12-06T20:23:08.120Z (94 s)
+- Run at: 2026-12-06T20:45:14.784Z (101 s)
 - Tool: tools/browser-check.mjs
 
 | Check | Assertions | Passed | Failed |

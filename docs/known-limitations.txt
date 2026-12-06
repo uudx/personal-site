@@ -1,0 +1,8 @@
+  - The site has no authentication and no private area on purpose (nothing private is published).
+  - The contact form creates an e-mail draft in the visitor's own mail application; it needs a configured mail program and gives no delivery confirmation.
+  - Real-browser checks ran in Microsoft Edge and Google Chrome (both Chromium, version 158). Firefox and Safari were not available for testing.
+  - InfinityFree may show a JavaScript/cookie "browser check" page to automated clients; tools/check-deployed.mjs detects this and the checks must then be done in a normal browser.
+  - HTTPS availability on a free InfinityFree subdomain depends on the host's current certificate policy; the release build upgrades http to https with a script, and an optional redirect is prepared (commented) in .htaccess.
+  - Kazakh and Russian texts were written by the AI assistant and must be proofread by the owner before launch.
+  - Personal facts are placeholders until the owner supplies them; the release build refuses to run while any remain.
+  - No screen-reader walkthrough and no test with another person have been recorded yet (see report, chapter 6).

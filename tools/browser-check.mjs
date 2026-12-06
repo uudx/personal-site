@@ -198,5 +198,8 @@ console.log(`\n${text}`);
 if (outFile) {
   mkdirSync(path.dirname(path.resolve(outFile)), { recursive: true });
   writeFileSync(outFile, text);
+  // machine-readable twin, used by tools/build-docs.mjs to fill result tokens in the report
+  const summary = Object.fromEntries(Object.entries(groups).map(([id, list]) => [id, { total: list.length, passed: list.filter((r) => r.status === 'PASS').length, failed: list.filter((r) => r.status === 'FAIL').length }]));
+  writeFileSync(outFile.replace(/\.md$/, '.json'), `${JSON.stringify({ browser: browser.version, base, runAt: new Date().toISOString(), groups: summary }, null, 2)}\n`);
 }
 process.exit(fails.length ? 1 : 0);

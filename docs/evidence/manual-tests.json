@@ -1,0 +1,61 @@
+{
+  "note": "Manual and deployed-site tests. Only tests that were really executed may be marked PASS or FAIL. PENDING means the student still has to run them; update this file and rebuild the report.",
+  "tests": [
+    {
+      "id": "M-01",
+      "title": "Usability test with at least one other person",
+      "result": "PENDING",
+      "date": "",
+      "env": "classmate or friend, own phone and laptop",
+      "evidence": "fill the table in docs/06-testing-security-quality.md, section 6.7"
+    },
+    {
+      "id": "M-02",
+      "title": "Screen-reader walkthrough (NVDA on Windows or VoiceOver on iPhone)",
+      "result": "PENDING",
+      "date": "",
+      "env": "",
+      "evidence": ""
+    },
+    {
+      "id": "M-03",
+      "title": "Learning page category filter: pressing a category hides the others, aria-pressed follows, count text is updated",
+      "result": "PASS",
+      "date": "2026-12-07",
+      "env": "Edge 158 (Chromium) in the Claude browser pane, desktop viewport",
+      "evidence": "performed interactively during the session with the draft content (one populated category); behaviour is in main.js section 5"
+    },
+    {
+      "id": "M-04",
+      "title": "In-page colour-contrast audit of every visible text element",
+      "result": "PASS",
+      "date": "2026-12-07",
+      "env": "Edge 158 in the Claude browser pane; dark scheme (earlier in the session) and light scheme (52 elements)",
+      "evidence": "0 failures in both schemes; the single gradient-highlighted heading measured by hand: 6.0:1 (needs 3:1 for large text)"
+    },
+    {
+      "id": "D-01",
+      "title": "tools/check-deployed.mjs against the public HTTPS URL",
+      "result": "PENDING",
+      "date": "",
+      "env": "after upload to InfinityFree",
+      "evidence": "docs/evidence/launch/deployed-check.md"
+    },
+    {
+      "id": "D-02",
+      "title": "tools/browser-check.mjs against the public HTTPS URL",
+      "result": "PENDING",
+      "date": "",
+      "env": "after upload to InfinityFree",
+      "evidence": "docs/evidence/launch/browser-check.md"
+    },
+    {
+      "id": "D-03",
+      "title": "Public URL opened on a real phone: every language, navigation path, form and layout",
+      "result": "PENDING",
+      "date": "",
+      "env": "",
+      "evidence": "screenshots in docs/evidence/launch/"
+    }
+  ]
+}
