@@ -10,8 +10,8 @@
       "lang": "en",
       "page": "index",
       "note": "",
-      "bytes": 270582,
-      "taken": "2026-12-06T20:45:24.056Z"
+      "bytes": 283377,
+      "taken": "2026-12-06T21:45:19.558Z"
     },
     {
       "file": "desktop-light-ru-index.png",
@@ -21,8 +21,8 @@
       "lang": "ru",
       "page": "index",
       "note": "",
-      "bytes": 280992,
-      "taken": "2026-12-06T20:45:24.973Z"
+      "bytes": 297727,
+      "taken": "2026-12-06T21:45:20.260Z"
     },
     {
       "file": "desktop-light-kk-index.png",
@@ -32,8 +32,8 @@
       "lang": "kk",
       "page": "index",
       "note": "",
-      "bytes": 287251,
-      "taken": "2026-12-06T20:45:25.918Z"
+      "bytes": 305422,
+      "taken": "2026-12-06T21:45:20.966Z"
     },
     {
       "file": "desktop-dark-en-index.png",
@@ -43,8 +43,8 @@
       "lang": "en",
       "page": "index",
       "note": "",
-      "bytes": 218445,
-      "taken": "2026-12-06T20:45:26.793Z"
+      "bytes": 224471,
+      "taken": "2026-12-06T21:45:21.652Z"
     },
     {
       "file": "desktop-light-en-education.png",
@@ -54,8 +54,8 @@
       "lang": "en",
       "page": "education",
       "note": "",
-      "bytes": 82992,
-      "taken": "2026-12-06T20:45:27.573Z"
+      "bytes": 93423,
+      "taken": "2026-12-06T21:45:22.313Z"
     },
     {
       "file": "desktop-light-en-learning.png",
@@ -65,8 +65,8 @@
       "lang": "en",
       "page": "learning",
       "note": "",
-      "bytes": 70602,
-      "taken": "2026-12-06T20:45:28.300Z"
+      "bytes": 78869,
+      "taken": "2026-12-06T21:45:22.914Z"
     },
     {
       "file": "desktop-light-en-projects.png",
@@ -76,8 +76,8 @@
       "lang": "en",
       "page": "projects",
       "note": "",
-      "bytes": 58890,
-      "taken": "2026-12-06T20:45:29.009Z"
+      "bytes": 66690,
+      "taken": "2026-12-06T21:45:23.487Z"
     },
     {
       "file": "desktop-light-kk-contact.png",
@@ -87,8 +87,8 @@
       "lang": "kk",
       "page": "contact",
       "note": "",
-      "bytes": 185758,
-      "taken": "2026-12-06T20:45:29.879Z"
+      "bytes": 189241,
+      "taken": "2026-12-06T21:45:24.192Z"
     },
     {
       "file": "desktop-light-en-form-errors.png",
@@ -98,8 +98,8 @@
       "lang": "en",
       "page": "contact",
       "note": "form-errors",
-      "bytes": 53078,
-      "taken": "2026-12-06T20:45:30.897Z"
+      "bytes": 56677,
+      "taken": "2026-12-06T21:45:25.075Z"
     },
     {
       "file": "tablet-light-en-index.png",
@@ -109,8 +109,8 @@
       "lang": "en",
       "page": "index",
       "note": "",
-      "bytes": 266028,
-      "taken": "2026-12-06T20:45:31.785Z"
+      "bytes": 278193,
+      "taken": "2026-12-06T21:45:25.708Z"
     },
     {
       "file": "tablet-light-ru-education.png",
@@ -120,8 +120,8 @@
       "lang": "ru",
       "page": "education",
       "note": "",
-      "bytes": 81955,
-      "taken": "2026-12-06T20:45:32.526Z"
+      "bytes": 97615,
+      "taken": "2026-12-06T21:45:26.311Z"
     },
     {
       "file": "mobile-light-kk-index.png",
@@ -131,8 +131,8 @@
       "lang": "kk",
       "page": "index",
       "note": "",
-      "bytes": 307088,
-      "taken": "2026-12-06T20:45:33.418Z"
+      "bytes": 163141,
+      "taken": "2026-12-06T21:45:26.967Z"
     },
     {
       "file": "mobile-light-ru-index.png",
@@ -142,8 +142,8 @@
       "lang": "ru",
       "page": "index",
       "note": "",
-      "bytes": 261260,
-      "taken": "2026-12-06T20:45:34.288Z"
+      "bytes": 156729,
+      "taken": "2026-12-06T21:45:27.603Z"
     },
     {
       "file": "mobile-light-en-index.png",
@@ -153,8 +153,8 @@
       "lang": "en",
       "page": "index",
       "note": "",
-      "bytes": 263970,
-      "taken": "2026-12-06T20:45:35.172Z"
+      "bytes": 274414,
+      "taken": "2026-12-06T21:45:28.282Z"
     },
     {
       "file": "mobile-light-kk-menu-open.png",
@@ -164,8 +164,8 @@
       "lang": "kk",
       "page": "index",
       "note": "menu-open",
-      "bytes": 91439,
-      "taken": "2026-12-06T20:45:36.393Z"
+      "bytes": 92945,
+      "taken": "2026-12-06T21:45:29.277Z"
     },
     {
       "file": "mobile-dark-ru-contact.png",
@@ -176,7 +176,7 @@
       "page": "contact",
       "note": "",
       "bytes": 86093,
-      "taken": "2026-12-06T20:45:37.144Z"
+      "taken": "2026-12-06T21:45:29.868Z"
     }
   ]
 }

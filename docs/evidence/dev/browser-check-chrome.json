@@ -1,7 +1,7 @@
 {
   "browser": "Chrome/158.0.8127.108",
   "base": "http://localhost:4173",
-  "runAt": "2026-12-06T20:45:14.789Z",
+  "runAt": "2026-12-06T21:45:12.625Z",
   "groups": {
     "BC-01": {
       "total": 105,
