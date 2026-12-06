@@ -147,7 +147,8 @@ code { font: 8.8pt Consolas, "Courier New", monospace; background: #eef1f4; padd
 pre.code { background: #f4f6f8; border: 1px solid #d9dee3; border-radius: 4px; padding: 5pt 7pt; margin: 4pt 0 8pt; font: 7.9pt/1.35 Consolas, "Courier New", monospace; white-space: pre-wrap; overflow-wrap: anywhere; }
 pre.code code { background: none; padding: 0; font: inherit; }
 table { border-collapse: collapse; width: 100%; margin: 4pt 0 9pt; font-size: 8.4pt; }
-th, td { border: 1px solid #cbd2d9; padding: 2.5pt 4pt; vertical-align: top; text-align: left; overflow-wrap: anywhere; }
+th, td { border: 1px solid #cbd2d9; padding: 2.5pt 4pt; vertical-align: top; text-align: left; overflow-wrap: break-word; }
+td code, th code { overflow-wrap: anywhere; }
 th { background: #e6f2f0; }
 thead { display: table-header-group; }
 tr { break-inside: avoid; }
