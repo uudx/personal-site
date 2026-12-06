@@ -909,6 +909,7 @@ p {
   background: var(--warm-soft);
   color: var(--warm);
   font-weight: 800;
+  white-space: nowrap;
 }
 
 /* Plans */
@@ -1252,7 +1253,8 @@ textarea:focus {
 /* 8. Responsive ---------------------------------------------------------- */
 @media (min-width: 40rem) {
   .achievement {
-    grid-template-columns: 7rem 1fr;
+    /* wide enough for labels such as "9-11 сыныптар" without wrapping */
+    grid-template-columns: 10rem 1fr;
   }
 
   .footer-inner {
