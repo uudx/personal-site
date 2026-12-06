@@ -1,6 +1,6 @@
 # 7. AI-assisted workflow (Task 7)
 
-The full prompts, complete responses and evaluations are in **`03_AI_Evidence.pdf`** (exchanges E-01 to E-08). This chapter summarises how the
+The full prompts, complete responses and evaluations are in **`03_AI_Evidence.pdf`** (exchanges E-01 to E-09). This chapter summarises how the
 assistant was used and what the student, and the tests, did about it.
 
 ## 7.1 Platform and way of working
@@ -10,8 +10,8 @@ assistant was used and what the student, and the tests, did about it.
 | Vibe-coding platform | Claude Code (Anthropic), Claude desktop app, "Code" tab |
 | Model | Claude Sonnet 5.5 (`claude-sonnet-5-5`) |
 | Mode | one agentic session: the assistant reads the assignment, plans, writes files, runs the build and the tests, drives a real browser and commits |
-| Student's input | the assignment PDF, a scope example, the name, a portrait photograph, three short messages (E-01 to E-04) |
-| Date | 2026-12-06 19:31 UTC onwards (the session ran past midnight local time) |
+| Student's input | the assignment PDF, a scope example, the name, a portrait photograph, short messages (E-01 to E-04) and, on 2026-12-07, the personal facts (E-09) |
+| Date | 2026-12-06 19:31 UTC onwards (the session ran past midnight local time and continued on 2026-12-07) |
 
 ## 7.2 The loop that was used
 
@@ -59,13 +59,12 @@ The student should read it, open the files, change something small (for example 
 | Plausible but unverified | CSP hash looked right, browser refused the script | real-browser run; test T-10 on the exact snippet |
 | Platform habits | PowerShell wrote a BOM into JSON | tolerant reader; rule in `AGENTS.md` |
 | Optimistic checks | the overflow probe could not fail on emulated phones (DEF-08) | negative control: inject a 1500 px element and see the probe fail |
-| Fabrication of personal content | none were invented | placeholders + release gate (T-19) |
+| Fabrication of personal content | none were invented; the assistant polished the facts given by the student and left out what was not said (for example no skills, ranks or calendar years were added) | placeholders until the facts arrived, release gate (T-19), source table in chapter 2.7 |
 | Supply chain | proposal to inject a CDN script | blocked; no runtime third-party code (rule 4 in `AGENTS.md`) |
 | Same-model review | author and reviewer are the same model | manual tests, peer test and screen-reader walkthrough are assigned to humans (chapter 6) |
 
 ## 7.7 Honest limits of this evidence
 
-* The student typed four messages. The remaining exchanges are the assistant's own debugging steps, a review, and a refused action, quoted from the session record.
+* The student typed five messages (E-01 to E-04 and E-09) and clicked two suggested answers. The remaining exchanges are the assistant's own debugging steps, a review, and a refused action, quoted from the session record.
 * Everything is quoted from the transcript of one session. No exchange from another chat tool is included, and none was invented.
-* Later conversation with the assistant (supplying the real facts, deploying, fixing what the peer test finds) is expected to add more exchanges; append them
-  as `docs/ai-log/E-09-*.md`, etc., and rebuild the PDFs.
+* The conversation goes on (publishing the repository, deployment, fixing what the peer test finds); append further exchanges as `docs/ai-log/E-10-*.md`, etc., and rebuild the PDFs.

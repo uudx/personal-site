@@ -10,7 +10,7 @@ This repository is a student's personal website (TSIS #01, KBTU). The human owne
 3. **No secrets** in the repository: no passwords, tokens, FTP data, e-mail passwords. Hosting credentials belong to the owner and stay outside git.
 4. **No third-party runtime code**: no CDN scripts, no remote fonts, no analytics, no cookies. Do not load libraries into the page "just to test".
 5. **No dependencies** unless the owner asks. Node 20 built-ins only (`node:test`, `node:fs`, ...).
-6. **Do not publish or push** anything; the owner decides what leaves the machine. Do not buy hosting or a domain.
+6. **Do not publish or push** anything unless the owner has asked for it in the current session (on 2026-12-07 the owner asked for the source code to be published on GitHub); the owner decides what leaves the machine. The website itself is hosted on InfinityFree (assignment rule); do not buy hosting or a domain.
 
 ## Architecture (do not break)
 

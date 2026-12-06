@@ -15,11 +15,15 @@ nothing to install, no database, no server code. The Apache file `.htaccess` is 
 telling the owner to delete it if the host answers HTTP 500; the Content-Security-Policy is also inside every page as a `<meta>` tag, so the protection does not depend on it.
 The contact form creates a mail draft in the visitor's mail program instead of sending mail from the server, which a free host would restrict.
 
+### Repository and hosting: what GitHub is used for
+
+On 2026-12-07 the student asked to "launch through GitHub". The assignment separates the two roles: the **repository** may be on GitHub (or on a vibe-coding platform) and is submitted as `02_Source`; the **website** must be published on **InfinityFree** with a free InfinityFree subdomain over HTTPS (task 8: "Use InfinityFree hosting and a free InfinityFree subdomain"). The assistant therefore publishes the source code on GitHub and does **not** use GitHub Pages for the submitted address; the public URL in `04_Demo.txt` is the InfinityFree one. The reasoning is recorded in exchange E-09.
+
 ## 8.3 Deployment checklist (done by the student)
 
 | # | Step | Notes |
 |---|---|---|
-| 1 | Fill every `TODO:` in `src/content/*.json`, contact mailbox in `site.config.json`; proofread Kazakh and Russian | `node build.mjs` prints how many placeholders remain |
+| 1 | The facts and the contact mailbox are filled in (E-09). Still to do: proofread the Kazakh and Russian text and check every statement | `node build.mjs` prints how many placeholders remain (now none) |
 | 2 | Create an InfinityFree account (free plan) and a free subdomain | own e-mail, own password; **do not buy** a domain or a premium plan; do not write the password anywhere in the package |
 | 3 | Open the client area and look at the SSL/HTTPS section for the subdomain | free subdomains normally get a certificate; the exact current policy of the host must be read in the client area (not verified by the assistant) |
 | 4 | Put the address in `site.config.json` as `siteUrl` (`https://...`) | the release build refuses anything that is not https |

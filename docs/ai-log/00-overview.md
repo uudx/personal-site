@@ -9,14 +9,15 @@
 | Vibe-coding platform | Claude Code (Anthropic), used inside the Claude desktop app, "Code" tab |
 | Model | Claude Sonnet 5.5 (`claude-sonnet-5-5`) |
 | Working mode | One long **agentic session**: the student writes short messages, the assistant plans, edits files, runs commands, opens a real browser and reports back |
-| Session length | 2026-12-06 19:31 UTC to the time this file was generated (about 1 hour of wall-clock time; the session was continued twice after the context window filled up) |
+| Session length | 2026-12-06 19:31 UTC to the time this file was generated (about 1 hour of wall-clock time; the session was continued twice after the context window filled up and again on 2026-12-07, when the student sent the personal facts) |
 | Recorded tool calls | about 390 records (Edit 112, PowerShell 73, Write 53, Read 47, browser tools about 60, others); the transcript repeats a few records, so the true number is slightly lower |
 | Source of the quotations | the session transcript file kept by Claude Code (`.jsonl`). Every prompt and response below was copied from it, not written afterwards from memory |
 
 ### What an "exchange" is in this project
 
-The assignment asks for at least six prompt/response exchanges. In this session the student typed **only four messages**
-(E-01 to E-04, copied word for word, including the spelling mistakes). The rest of the work is the assistant acting on its
+The assignment asks for at least six prompt/response exchanges. In this session the student typed **only five messages**
+(E-01 to E-04 and E-09, copied word for word, including the spelling mistakes) and clicked two suggested answers (the branch name in E-01
+and "Пришлю факты" in E-09). The rest of the work is the assistant acting on its
 own inside the same run, and a few of those actions are real prompt/response pairs of a different kind:
 
 * **E-05 and E-06** are the assistant's own debugging exchanges: the "prompt" is a tool call, the "response" is what the
@@ -24,6 +25,7 @@ own inside the same run, and a few of those actions are real prompt/response pai
 * **E-07** is the agentic code review: the review instruction (a built-in Claude Code skill) is quoted in full and the
   complete list of ten findings is the response.
 * **E-08** is a suggestion that was **rejected**: a tool call that was blocked by the permission system and was not repeated.
+* **E-09** is the student's message of 2026-12-07 with the personal facts and the request to launch through GitHub, and what the assistant did with it (including where it had to say "no" to a request because the assignment says otherwise).
 
 Nothing in this folder was invented to reach the number six. Where the "prompt" is not typed by the student, the file says so.
 The student is the author of the idea (one site, three languages, own facts), the assistant is the author of the code; see
@@ -41,6 +43,7 @@ section 4 and the student's declaration at the end.
 | E-06 | debugging | browser console | the browser blocked the only inline script (Content-Security-Policy) | fixed, regression test T-10 |
 | E-07 | agentic review | built-in review skill | review of `build.mjs src tools tests`, high effort | 10 findings: 9 accepted, 1 partly applied |
 | E-08 | rejected suggestion | tool call | load axe-core from a CDN to audit accessibility | **rejected** by the permission system; replaced by an own audit |
+| E-09 | student prompt (next day) | student | personal facts for the site, and "let's launch through GitHub" | facts accepted and written in three languages; GitHub used for the repository only, hosting stays InfinityFree as the assignment requires |
 
 ## 3. Accepted, corrected and rejected suggestions (assignment T7)
 

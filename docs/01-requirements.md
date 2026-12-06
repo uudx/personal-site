@@ -34,7 +34,7 @@ The product is an original, trilingual (Kazakh, Russian, English), responsive an
 
 | ID | Risk | Likelihood / impact | Response |
 |---|---|---|---|
-| RK-01 | Personal facts are wrong or invented by the AI assistant | high / high | no personal fact is generated: all of them are `TODO:` placeholders that the owner fills; the release build refuses placeholders (`T-16`) |
+| RK-01 | Personal facts are wrong or invented by the AI assistant | high / high | no personal fact is generated: every statement comes from the owner's own message (chapter 2.7, exchange E-09); anything unknown stays a visible `TODO:` placeholder, and the release build refuses placeholders (`T-16`) |
 | RK-02 | Oversharing of private data | medium / high | classification table (chapter 2); automated privacy test `T-11` |
 | RK-03 | Hosting limits (HTTPS, `.htaccess` error 500, browser check for bots) | medium / medium | conservative `.htaccess`, CSP also as `<meta>`, documented fallback and manual checklist (chapter 8) |
 | RK-04 | Translation errors in Kazakh or Russian | medium / medium | parity test `T-03`; the owner must proofread (open item) |

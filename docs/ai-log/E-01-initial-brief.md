@@ -3,10 +3,10 @@
 **Prompt author:** the student. **Tool/model:** Claude Code, Claude Sonnet 5.5. **Attachments:** the assignment PDF
 (`Lesson #14 - Software Engineering - TSIS #01.pdf`) and a link to a classmate's finished site, given as an example.
 
-## Prompt (verbatim, spelling kept)
+## Prompt (verbatim, spelling kept; the Windows user name inside the file path is replaced by `<user>` for privacy)
 
 ```
-@"C:\Users\ip-it\Downloads\Lesson #14 - Software Engineering - TSIS #01.pdf"
+@"C:\Users\<user>\Downloads\Lesson #14 - Software Engineering - TSIS #01.pdf"
 https://diasovpn2.github.io/?fresh=1
 
 Срочно сделай за мення tsis я тебе скинул пример моего друга
@@ -54,7 +54,7 @@ languages as separate folders) and the student did not object. The choice is exp
 
 * The student's message contains **no personal facts at all** (no name, school, major, hobbies). The assistant could not
   and did not invent them. Every personal text on the site is a visible `TODO` placeholder, and the release build refuses
-  to run while any placeholder is left (test T-19).
+  to run while any placeholder is left (test T-19). The facts arrived the next day, see E-09.
 * The assignment says that identical sites fail. The friend's site was therefore treated as read-only background
   (see X-2 in the overview).
 * The deadline in the PDF is 2026-12-06 23:59:59. The session date is already 2026-12-07 (the work started at 00:31 local time).

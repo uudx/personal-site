@@ -4,7 +4,7 @@
 
 The site was generated with an AI coding assistant, **Claude Code (Anthropic) running Claude Sonnet 5.5**, inside the Claude desktop app, which also provides a built-in browser pane that was used to look at and test the result. The exact initial prompt and the first usable output are preserved in `03_AI_Evidence.pdf` (exchanges E-01 and E-02). The sequence was: assignment brief and example read, requirements and architecture decided, generator and content model written, styles and script written, tests written, defects found in the browser and fixed, agentic review and corrections, documentation. Every step is a commit.
 
-The student's role in this session: supplied the assignment, a scope example, the name and a portrait photograph, and must still supply the real personal facts, proofread Kazakh and Russian, deploy, test with another person and attend the checkpoints. The student remains responsible for every claim and line of code and must be able to explain them (see `docs/demo-guide.md` for a walkthrough).
+The student's role in this session: supplied the assignment, a scope example, the name, a portrait photograph and (on 2026-12-07) the personal facts, and must still proofread Kazakh and Russian, deploy, test with another person and attend the checkpoints. The student remains responsible for every claim and line of code and must be able to explain them (see `docs/demo-guide.md` for a walkthrough).
 
 ## 4.2 Repository layout
 
@@ -47,7 +47,7 @@ Conventions: ES modules, no dependencies, two-space indentation, every user-visi
 |---|---|
 | Dependencies | none: `package.json` has no `dependencies` or `devDependencies`; no `node_modules` |
 | Unused code | an icon-usage review found two unused icons (`copy`, `check`) which were removed; a scan of all 109 CSS class names against templates, script and built pages found none unused |
-| Placeholder text | intentional and visible: 232 `TODO:` strings in the content files wait for the owner; the release build refuses them |
+| Placeholder text | none left in the content files since the student supplied the facts (E-09); the release build still refuses any `TODO:` and, until the public address is known, an empty `siteUrl` |
 | Fabricated claims | none: no personal fact was generated (chapter 2) |
 | Exposed secrets | none: pattern scan over all 46 tracked files (private keys, cloud and VCS tokens, `password=`/`token=` assignments, URLs with credentials) found 0 hits; `.gitignore` excludes `.env*`, keys and build output |
 | Unnecessary packages | none, because there are no packages |

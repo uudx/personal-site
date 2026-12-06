@@ -75,7 +75,7 @@ Raw output: `docs/evidence/dev/browser-check-edge.md`, `browser-check-chrome.md`
 
 {{testtable}}
 
-### Screenshots (draft content, placeholders visible)
+### Screenshots (real content supplied by the student)
 
 {{screens:dev}}
 
@@ -92,6 +92,8 @@ Raw output: `docs/evidence/dev/browser-check-edge.md`, `browser-check-chrome.md`
 | DEF-07 | Four of the first 17 tests failed for test-code reasons | first test run | `<header>` inside `main` was counted as the site header; CSP regex ran on an escaped attribute; phone regex matched an ISO date and SVG path numbers; wrong field order assumed | tests corrected; suite green |
 | DEF-08 | Browser-check overflow probe could not fail on emulated phones | negative control (inject a 1500 px element) | the browser widens the layout viewport on overflow, so `scrollWidth > innerWidth` was never true | probe compares against the requested width; negative control now detects it; both browsers re-run |
 | DEF-09 | Evidence screenshots in "light" were dark and mobile shots were cropped | looking at the first screenshots | headless Edge ignored the colour-scheme flag and enforces a minimum window width | screenshots now use DevTools device emulation (true 375 px, forced scheme) |
+| DEF-10 | The achievement label wrapped onto two lines on desktop ("Grades 9-11", "9-11 сыныптар") | looking at the full-page screenshots of the Beyond page with the real content (2026-12-07) | the label column was a fixed 7 rem, sized for four-digit years | column widened to 10 rem and the label set to `white-space: nowrap`; checked again in en, ru and kk, and `BC-01` re-run |
+| DEF-11 | The university was abbreviated "КБТУ" / "ҚБТУ" in the footer and metadata but "KBTU" in the content | reading the real-content pages in all three languages | interface texts had been written before the facts were known | footer and page descriptions use "KBTU" in all three languages (the assignment asks for consistent terminology) |
 
 The agentic code-review findings R-01..R-10 are listed in chapter 7.
 

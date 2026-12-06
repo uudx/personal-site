@@ -19,11 +19,11 @@ node --test tests/        # automated tests (26 test cases)
 
 The same through npm: `npm run build`, `npm run serve`, `npm test`, `npm run check` (build + tests).
 
-## Before publishing: fill in your own facts
+## Before publishing
 
-1. Replace every `TODO:` text in `src/content/kk.json`, `ru.json`, `en.json` with your real information (all three files must keep the same structure).
-2. Set the real public contact mailbox in `site.config.json` (`contact.emailUser`, `contact.emailDomain`) and add `https://` links under `contact.links` if you want any.
-3. Put the public HTTPS address into `siteUrl` once the site is online.
+1. The personal facts were filled in on 2026-12-07 from the owner's own message (no `TODO:` is left). Any later change goes into `src/content/kk.json`, `ru.json`, `en.json`, which must keep the same structure. The Kazakh and Russian text still has to be proofread by the owner.
+2. The public contact mailbox and the GitHub profile link are in `site.config.json` (`contact`).
+3. Put the public HTTPS address (InfinityFree free subdomain) into `siteUrl` once the site is online.
 4. Run `node build.mjs --release`. The **release build refuses to finish** while a placeholder is left, a link is not `https://`, the contact is missing or the photo file does not exist.
 5. Upload the **contents** of `dist/` (not the folder itself) to the `htdocs` folder of the hosting account (see `docs/08-deployment-launch.md`).
 
