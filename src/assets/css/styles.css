@@ -1020,9 +1020,9 @@ textarea:focus {
 }
 
 .field-check input {
-  width: 1.4rem;
-  height: 1.4rem;
-  margin: 0.15rem 0 0;
+  width: 1.6rem; /* WCAG 2.2 target size: at least 24 CSS px */
+  height: 1.6rem;
+  margin: 0.05rem 0 0;
   accent-color: var(--accent);
 }
 
@@ -1338,8 +1338,19 @@ textarea:focus {
   }
 }
 
-@media (max-width: 22.5rem) {
+/* Phones: keep brand, language switch and menu button on a single header row */
+@media (max-width: 26rem) {
   .brand-name {
     display: none;
+  }
+}
+
+@media (max-width: 23rem) {
+  .menu-text {
+    display: none;
+  }
+
+  .menu-btn {
+    padding-inline: 0.75rem;
   }
 }
