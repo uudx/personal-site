@@ -6,7 +6,8 @@
 |---|---|
 | Student | Amambay Nurzhan (the website shows the name as "Nurzhan Amambay") |
 | E-mail subject | Software Engineering - TSIS #01 - Amambay Nurzhan |
-| Public HTTPS URL | {{meta:siteUrl}} |
+| Public HTTPS URL (InfinityFree) | {{meta:siteUrl}} |
+| Source repository (GitHub) | {{meta:repoUrl}} |
 | Final commit | `{{meta:commit}}`{{meta:dirty}} |
 | Branch / tag | {{meta:branch}} / {{meta:tag}} (commits in history: {{meta:commits}}) |
 | Vibe-coding platform | Claude Code (Anthropic), model Claude Sonnet 5.5 (`claude-sonnet-5-5`), Claude desktop app with its built-in browser pane |
@@ -21,7 +22,7 @@
 | `01_Report.pdf` | this document: requirements, backlog, ethics, design, traceability, test evidence, launch evidence, reflection |
 | `02_Source.zip` / repository link | complete source, `README.md`, `AGENTS.md`, diagram sources (`docs/diagrams/*.mmd`), `LICENSE` |
 | `03_AI_Evidence.pdf` | AI exchanges with prompts, responses and my evaluation |
-| `04_Demo.txt` | public URL, commit, known limitations (no credentials: the site has no login) |
+| `04_Demo.txt` | public URL, repository link, commit, known limitations (no credentials: the site has no login) |
 
 ## Status of this package at generation time
 

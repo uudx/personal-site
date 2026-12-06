@@ -74,9 +74,13 @@ function resolveResult(arg) {
 const dirty = git('status', '--porcelain', '--', '.', ':!submission', ':!docs/_build').length > 0;
 const commit = git('rev-parse', 'HEAD');
 const probe = await build({ out: mkdtempSync(path.join(os.tmpdir(), 'docs-probe-')) });
+// The repository link is read from the real `origin` remote, so the package never shows an address that was typed by hand.
+const origin = git('remote', 'get-url', 'origin');
+const repoUrl = /^https:\/\/github\.com\/[\w.-]+\/[\w.-]+$/.test(origin) ? origin.replace(/\.git$/, '') : '';
 const openItems = [];
 if (probe.todos.length) openItems.push(`${probe.todos.length} placeholder (TODO) texts in the content files: personal facts still to be filled in by the owner`);
 if (!/^https:\/\//.test(cfg.siteUrl || '')) openItems.push('site not deployed yet: no public HTTPS URL in site.config.json');
+if (!repoUrl) openItems.push('source code not published yet: no GitHub "origin" remote in the repository');
 for (const m of manual.filter((x) => x.result === 'PENDING')) openItems.push(`${m.id} ${m.title}: pending`);
 if (dirty) openItems.push('uncommitted changes in the repository: commit before generating the final package');
 
@@ -88,6 +92,7 @@ const meta = {
   dirty: dirty ? ' (+ uncommitted changes)' : '',
   date: new Date().toISOString().slice(0, 10),
   siteUrl: /^https:\/\//.test(cfg.siteUrl || '') ? cfg.siteUrl : 'NOT DEPLOYED YET',
+  repoUrl: repoUrl || 'NOT PUBLISHED YET',
   testsTotal: String(tests.length),
   testsPassed: String(passed),
   node: process.version,
@@ -218,7 +223,7 @@ const demo = `Software Engineering - TSIS #01 - Amambay Nurzhan
 Public HTTPS URL : ${meta.siteUrl}
 Final commit     : ${meta.commit}${meta.dirty}
 Branch / tag     : ${meta.branch} / ${meta.tag}
-Repository link  : (add the GitHub link here after pushing; the committed source is also in 02_Source.zip)
+Repository link  : ${repoUrl || '(not published yet; the committed source is in 02_Source.zip)'}
 Launch date      : (fill in after upload to InfinityFree)
 Login            : none. The site has no authentication and no private area, so there are no test credentials.
 Vibe-coding tool : Claude Code (Anthropic) with model Claude Sonnet 5.5 (claude-sonnet-5-5), used through the Claude desktop app

@@ -9,8 +9,8 @@
 | Vibe-coding platform | Claude Code (Anthropic), used inside the Claude desktop app, "Code" tab |
 | Model | Claude Sonnet 5.5 (`claude-sonnet-5-5`) |
 | Working mode | One long **agentic session**: the student writes short messages, the assistant plans, edits files, runs commands, opens a real browser and reports back |
-| Session length | 2026-12-06 19:31 UTC to the time this file was generated (about 1 hour of wall-clock time; the session was continued twice after the context window filled up and again on 2026-12-07, when the student sent the personal facts) |
-| Recorded tool calls | about 390 records (Edit 112, PowerShell 73, Write 53, Read 47, browser tools about 60, others); the transcript repeats a few records, so the true number is slightly lower |
+| Session length | 2026-12-06 19:31 UTC to the time this file was generated (about 2 to 3 hours of wall-clock time; the session was continued three times after the context window filled up; the student sent the personal facts at 21:20 UTC, which is 02:20 on 2026-12-07 local time) |
+| Recorded tool calls | more than 440 unique tool calls, counted from the transcript by tool-use id when this file was last updated (Edit 107, Write 69, PowerShell 67, browser tools 66, Read 51, Bash 32, Grep 24, app tools 14, others 17) |
 | Source of the quotations | the session transcript file kept by Claude Code (`.jsonl`). Every prompt and response below was copied from it, not written afterwards from memory |
 
 ### What an "exchange" is in this project

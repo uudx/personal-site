@@ -49,7 +49,7 @@ Conventions: ES modules, no dependencies, two-space indentation, every user-visi
 | Unused code | an icon-usage review found two unused icons (`copy`, `check`) which were removed; a scan of all 109 CSS class names against templates, script and built pages found none unused |
 | Placeholder text | none left in the content files since the student supplied the facts (E-09); the release build still refuses any `TODO:` and, until the public address is known, an empty `siteUrl` |
 | Fabricated claims | none: no personal fact was generated (chapter 2) |
-| Exposed secrets | none: pattern scan over all 46 tracked files (private keys, cloud and VCS tokens, `password=`/`token=` assignments, URLs with credentials) found 0 hits; `.gitignore` excludes `.env*`, keys and build output |
+| Exposed secrets | none: `git grep` over all 85 tracked files (private keys, cloud and VCS tokens, `password=`/`token=` assignments, URLs with credentials), run again on 2026-12-07 just before the repository was published, found 0 hits; `.gitignore` excludes `.env*`, keys and build output |
 | Unnecessary packages | none, because there are no packages |
 | Third-party requests | none (test `T-10`) |
 | Image | portrait re-encoded to 480 x 600, 30 KB, all metadata removed (`T-11`) |
