@@ -1,0 +1,17 @@
+{
+  "name": "personal-site",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Trilingual (Kazakh / Russian / English) personal website - TSIS #01, Software Engineering, KBTU",
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "build": "node build.mjs",
+    "build:release": "node build.mjs --release",
+    "serve": "node tools/serve.mjs",
+    "test": "node --test tests/",
+    "check": "node build.mjs && node --test tests/",
+    "docs": "node tools/build-docs.mjs"
+  }
+}

@@ -1,0 +1,16 @@
+# generated output - rebuilt with `npm run build`
+dist/
+release/
+docs/_build/
+
+# local tooling config
+.claude/
+
+# local / secret material must never be committed
+.env
+.env.*
+*.pem
+*.key
+node_modules/
+.DS_Store
+Thumbs.db
