@@ -8,9 +8,11 @@
   ],
   "pages": ["home", "education", "learning", "beyond", "projects", "plans", "contact"],
   "contact": {
-    "emailUser": "TODO.mailbox",
-    "emailDomain": "example.com",
-    "links": []
+    "emailUser": "amambaynurzhan",
+    "emailDomain": "gmail.com",
+    "links": [
+      { "label": "GitHub", "url": "https://github.com/uudx", "display": "github.com/uudx" }
+    ]
   },
   "photo": { "file": "portrait.jpg", "width": 480, "height": 600 }
 }

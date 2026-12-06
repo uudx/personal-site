@@ -1,6 +1,6 @@
 {
   "site": {
-    "footerNote": "ҚБТУ-дағы оқу жобасы ретінде код жазуға арналған жасанды интеллект көмекшісінің көмегімен жасалған; автор тексеріп, қолдау көрсетіп отырады.",
+    "footerNote": "KBTU-дағы оқу жобасы ретінде код жазуға арналған жасанды интеллект көмекшісінің көмегімен жасалған; автор тексеріп, қолдау көрсетіп отырады.",
     "updated": "Соңғы жаңарту",
     "backToTop": "Жоғарыға",
     "license": "Код: MIT лицензиясы. Мәтіндер мен фотосуреттер © {name}."
@@ -37,7 +37,7 @@
   "pages": {
     "home": {
       "title": "Басты бет",
-      "description": "{name} жеке сайты: ҚБТУ-дағы білім, оқу портфолиосы, жобалар және жоспарлар.",
+      "description": "{name} жеке сайты: KBTU-дағы білім, оқу портфолиосы, жобалар және жоспарлар.",
       "eyebrow": "Жеке сайт",
       "h1": "Сәлем, мен {name}",
       "ctaPrimary": "Менің білімім",
@@ -147,33 +147,33 @@
   },
   "profile": {
     "name": "Нұржан Амамбай",
-    "headline": "TODO: one-line headline, e.g. role or focus",
-    "intro": "TODO: two or three sentences about who you are and what you are working towards.",
+    "headline": "KBTU студенті · веб және мобильді әзірлеу (Flutter, Kotlin)",
+    "intro": "Мен Алматыдағы KBTU-да «Есептеу техникасы және бағдарламалық қамтамасыз ету» мамандығы бойынша оқитын үшінші курс студентімін. Мені веб-әзірлеу, сондай-ақ Flutter және Kotlin арқылы мобильді әзірлеу қызықтырады. Мақсатым — бағдарламалау әлеміне батыл кіріп, осы салада ықпалды тұлғаға айналу.",
     "photoAlt": "Портрет: Нұржан Амамбай, бас пен иық, қысқа қара шаш, қара футболка, ақ фон.",
     "glance": {
-      "university": "TODO: Kazakh-British Technical University (KBTU)",
-      "major": "TODO: your major",
-      "year": "TODO: year of study",
-      "school": "TODO: previous high school"
+      "university": "Қазақстан-Британ техникалық университеті (KBTU)",
+      "major": "Есептеу техникасы және бағдарламалық қамтамасыз ету",
+      "year": "3-курс",
+      "school": "Қаныш Сәтбаев атындағы BINOM School, Астана"
     }
   },
   "education": {
     "items": [
       {
-        "period": "TODO: years",
-        "institution": "TODO: Kazakh-British Technical University (KBTU)",
-        "place": "TODO: city, country",
-        "programme": "TODO: major",
-        "summary": "TODO: two or three sentences about your studies.",
-        "highlights": ["TODO: highlight one", "TODO: highlight two"]
+        "period": "3-курс (қазір)",
+        "institution": "Қазақстан-Британ техникалық университеті (KBTU)",
+        "place": "Алматы, Қазақстан",
+        "programme": "Есептеу техникасы және бағдарламалық қамтамасыз ету",
+        "summary": "Мен Алматыда үшінші курста оқимын және бағдарламалау саласындағы мансапқа қарай ілгерілеп келемін.",
+        "highlights": ["Көп пайдалы білім", "Көптеген жаңа достар", "Түрлі іс-шараларға белсенді қатысу"]
       },
       {
-        "period": "TODO: years",
-        "institution": "TODO: previous high school",
-        "place": "TODO: city, country",
-        "programme": "TODO: profile or programme",
-        "summary": "TODO: two or three sentences about your school years.",
-        "highlights": ["TODO: highlight one", "TODO: highlight two"]
+        "period": "9–11 сыныптар",
+        "institution": "Қаныш Сәтбаев атындағы BINOM School",
+        "place": "Астана, Қазақстан",
+        "programme": "Орта білім",
+        "summary": "Осы мектепте 9-сыныптан 11-сыныпқа дейін ынтамен оқыдым.",
+        "highlights": ["Көп дос", "Өзім жақсы көретін волейбол", "Көптеген қызықты оқиғалар"]
       }
     ]
   },
@@ -186,24 +186,23 @@
       { "id": "other", "label": "Басқа" }
     ],
     "subjects": [
-      { "title": "TODO: course title", "category": "programming", "term": "TODO: term", "description": "TODO: an accurate two-sentence description of the course and what you did.", "skills": ["TODO: skill", "TODO: skill"] },
-      { "title": "TODO: course title", "category": "systems", "term": "TODO: term", "description": "TODO: an accurate two-sentence description of the course and what you did.", "skills": ["TODO: skill", "TODO: skill"] },
-      { "title": "TODO: course title", "category": "engineering", "term": "TODO: term", "description": "TODO: an accurate two-sentence description of the course and what you did.", "skills": ["TODO: skill", "TODO: skill"] }
+      { "title": "Алгоритмдеу", "category": "programming", "term": "3-семестр", "description": "Алгоритмдердің әртүрлі түрлерін және олардың қалай жұмыс істейтінін зерттедім. Бұл маған өте қызықты болды.", "skills": ["Алгоритм түрлері"] },
+      { "title": "Веб-бағдарламалау", "category": "programming", "term": "4-семестр", "description": "Веб-сайттар жасауды үйрендім. Оқытушы мені пәнге қатты қызықтырды.", "skills": ["Сайттар жасау"] },
+      { "title": "Философия", "category": "other", "term": "5-семестр", "description": "Әртүрлі философтардың еңбектерін оқыдым, бұл маған шынымен қызықты болды.", "skills": ["Философиялық еңбектерді оқу"] }
     ]
   },
   "beyond": {
     "hobbies": [
-      { "title": "TODO: hobby", "text": "TODO: one or two sentences." },
-      { "title": "TODO: hobby", "text": "TODO: one or two sentences." },
-      { "title": "TODO: hobby", "text": "TODO: one or two sentences." }
+      { "title": "Волейбол", "text": "Волейбол ойнағанды жақсы көремін және бес жыл осымен шұғылдандым." },
+      { "title": "Бейне ойындар", "text": "Dota 2 бейне ойынын ойнаймын." },
+      { "title": "Кітап оқу", "text": "Тағы бір хобби — кітап оқу." }
     ],
     "achievements": [
-      { "when": "TODO: year", "title": "TODO: achievement", "text": "TODO: one or two sentences." },
-      { "when": "TODO: year", "title": "TODO: achievement", "text": "TODO: one or two sentences." }
+      { "when": "9-сынып", "title": "Домбыра бойынша музыкалық байқау", "text": "Домбыра бойынша музыкалық байқауда жеңімпаз атандым. Домбыра — қазақтың дәстүрлі екі ішекті аспабы." },
+      { "when": "9–11 сыныптар", "title": "Математика олимпиадалары", "text": "9–11 сыныптарда математика олимпиадаларында жеңіске жеттім." }
     ],
     "activities": [
-      { "when": "TODO: years", "role": "TODO: role", "org": "TODO: club or organisation", "text": "TODO: one or two sentences." },
-      { "when": "TODO: years", "role": "TODO: role", "org": "TODO: club or organisation", "text": "TODO: one or two sentences." }
+      { "when": "1–2 курс", "role": "Музыкант", "org": "Оркестр", "text": "Университеттің бірінші және екінші курстарында оркестрге қатыстым: домбыра мен бас аспабында ойнадым." }
     ]
   },
   "projects": {
@@ -215,18 +214,17 @@
       "professional": "Жұмыс жобасы (жабық)"
     },
     "items": [
-      { "title": "TODO: project name", "status": "academic", "summary": "TODO: what it is, what you did, what you learned.", "tags": ["TODO: tag", "TODO: tag"], "links": [] },
-      { "title": "TODO: project name", "status": "personal", "summary": "TODO: what it is, what you did, what you learned.", "tags": ["TODO: tag", "TODO: tag"], "links": [] },
-      { "title": "TODO: project name", "status": "team", "summary": "TODO: what it is, what you did, what you learned.", "tags": ["TODO: tag", "TODO: tag"], "links": [] }
+      { "title": "Flutter қосымшасы (тапсырыс бойынша)", "status": "professional", "summary": "Екінші курста тапсырыс бойынша Flutter-де әзірлеген қосымшам. Тапсырыс сәтті орындалды.", "tags": ["Flutter", "Қосымша әзірлеу"], "links": [] },
+      { "title": "Unity-де жасалған компьютерлік ойындар", "status": "personal", "summary": "Мектепте оқып жүргенде (7–11 сыныптар) Unity-де компьютерлік ойындар әзірледім.", "tags": ["Unity", "Ойын әзірлеу"], "links": [] }
     ]
   },
   "plans": {
-    "horizons": { "short": "Келесі 12 ай", "mid": "2–4 жыл", "long": "Ұзақ мерзімде" },
+    "horizons": { "short": "Келесі 12 ай", "mid": "2–4 жыл", "long": "Ұзақ мерзімде", "also": "Сондай-ақ жоспарымда" },
     "items": [
-      { "horizon": "short", "title": "TODO: near-term goal", "text": "TODO: one or two sentences." },
-      { "horizon": "mid", "title": "TODO: mid-term goal", "text": "TODO: one or two sentences." },
-      { "horizon": "long", "title": "TODO: long-term goal", "text": "TODO: one or two sentences." }
+      { "horizon": "short", "title": "Мамандығым бойынша тағылымдама немесе жұмыс", "text": "Мамандығым бойынша тағылымдама немесе жұмыс тауып, ақыры нақты жобалармен айналысқым келеді. Қазір белсенді іздеп жүрмін." },
+      { "horizon": "long", "title": "Бағдарламалаудағы ықпалды тұлға", "text": "Бағдарламалау әлеміне батыл кіріп, осы салада ықпалды тұлғаға айналғым келеді." },
+      { "horizon": "also", "title": "Инвестиция", "text": "Инвестициямен айналысуды жоспарлап отырмын." }
     ],
-    "skills": ["TODO: skill", "TODO: skill", "TODO: skill", "TODO: skill"]
+    "skills": ["Веб-әзірлеу", "Мобильді әзірлеу", "Flutter", "Kotlin"]
   }
 }

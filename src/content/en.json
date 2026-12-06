@@ -147,33 +147,33 @@
   },
   "profile": {
     "name": "Nurzhan Amambay",
-    "headline": "TODO: one-line headline, e.g. role or focus",
-    "intro": "TODO: two or three sentences about who you are and what you are working towards.",
+    "headline": "KBTU student · web and mobile development (Flutter, Kotlin)",
+    "intro": "I am a third-year student of Computer System and Software at KBTU in Almaty, interested in web development and in mobile development with Flutter and Kotlin. My goal is to break into the world of programming and become an influential person in the field.",
     "photoAlt": "Portrait of Nurzhan Amambay: head and shoulders, short dark hair, black T-shirt, plain white background.",
     "glance": {
-      "university": "TODO: Kazakh-British Technical University (KBTU)",
-      "major": "TODO: your major",
-      "year": "TODO: year of study",
-      "school": "TODO: previous high school"
+      "university": "Kazakh-British Technical University (KBTU)",
+      "major": "Computer System and Software (CSS)",
+      "year": "3rd year",
+      "school": "BINOM School named after Kanysh Satpayev, Astana"
     }
   },
   "education": {
     "items": [
       {
-        "period": "TODO: years",
-        "institution": "TODO: Kazakh-British Technical University (KBTU)",
-        "place": "TODO: city, country",
-        "programme": "TODO: major",
-        "summary": "TODO: two or three sentences about your studies.",
-        "highlights": ["TODO: highlight one", "TODO: highlight two"]
+        "period": "Year 3 (current)",
+        "institution": "Kazakh-British Technical University (KBTU)",
+        "place": "Almaty, Kazakhstan",
+        "programme": "Computer System and Software (CSS)",
+        "summary": "I am in my third year of studies in Almaty, working towards a career in programming.",
+        "highlights": ["A lot of useful knowledge", "Many new friends", "Active participation in various events"]
       },
       {
-        "period": "TODO: years",
-        "institution": "TODO: previous high school",
-        "place": "TODO: city, country",
-        "programme": "TODO: profile or programme",
-        "summary": "TODO: two or three sentences about your school years.",
-        "highlights": ["TODO: highlight one", "TODO: highlight two"]
+        "period": "Grades 9–11",
+        "institution": "BINOM School named after Kanysh Satpayev",
+        "place": "Astana, Kazakhstan",
+        "programme": "Secondary education",
+        "summary": "I studied there from grade 9 to grade 11 and worked diligently.",
+        "highlights": ["Many friends", "Volleyball, which I loved to play", "Plenty of interesting stories"]
       }
     ]
   },
@@ -186,24 +186,23 @@
       { "id": "other", "label": "Other" }
     ],
     "subjects": [
-      { "title": "TODO: course title", "category": "programming", "term": "TODO: term", "description": "TODO: an accurate two-sentence description of the course and what you did.", "skills": ["TODO: skill", "TODO: skill"] },
-      { "title": "TODO: course title", "category": "systems", "term": "TODO: term", "description": "TODO: an accurate two-sentence description of the course and what you did.", "skills": ["TODO: skill", "TODO: skill"] },
-      { "title": "TODO: course title", "category": "engineering", "term": "TODO: term", "description": "TODO: an accurate two-sentence description of the course and what you did.", "skills": ["TODO: skill", "TODO: skill"] }
+      { "title": "Algorithmization", "category": "programming", "term": "Semester 3", "description": "I explored different types of algorithms and how they work. It was genuinely interesting to me.", "skills": ["Types of algorithms"] },
+      { "title": "Web programming", "category": "programming", "term": "Semester 4", "description": "I learned how to create websites. The instructor sparked a strong interest in the subject.", "skills": ["Creating websites"] },
+      { "title": "Philosophy", "category": "other", "term": "Semester 5", "description": "I studied the works of different philosophers. The course was genuinely interesting to me.", "skills": ["Reading philosophical works"] }
     ]
   },
   "beyond": {
     "hobbies": [
-      { "title": "TODO: hobby", "text": "TODO: one or two sentences." },
-      { "title": "TODO: hobby", "text": "TODO: one or two sentences." },
-      { "title": "TODO: hobby", "text": "TODO: one or two sentences." }
+      { "title": "Volleyball", "text": "I love playing volleyball and trained in it for five years." },
+      { "title": "Video games", "text": "I play the video game Dota 2." },
+      { "title": "Reading", "text": "Reading books is another hobby of mine." }
     ],
     "achievements": [
-      { "when": "TODO: year", "title": "TODO: achievement", "text": "TODO: one or two sentences." },
-      { "when": "TODO: year", "title": "TODO: achievement", "text": "TODO: one or two sentences." }
+      { "when": "Grade 9", "title": "Dombra music competition", "text": "I won a music competition for the dombra, the traditional Kazakh two-stringed instrument." },
+      { "when": "Grades 9–11", "title": "Mathematics olympiads", "text": "I won mathematics olympiads during grades 9 to 11." }
     ],
     "activities": [
-      { "when": "TODO: years", "role": "TODO: role", "org": "TODO: club or organisation", "text": "TODO: one or two sentences." },
-      { "when": "TODO: years", "role": "TODO: role", "org": "TODO: club or organisation", "text": "TODO: one or two sentences." }
+      { "when": "Years 1–2", "role": "Musician", "org": "Orchestra", "text": "During my first two years of university I performed in an orchestra, playing the dombra and the bass." }
     ]
   },
   "projects": {
@@ -215,18 +214,17 @@
       "professional": "Professional (private)"
     },
     "items": [
-      { "title": "TODO: project name", "status": "academic", "summary": "TODO: what it is, what you did, what you learned.", "tags": ["TODO: tag", "TODO: tag"], "links": [] },
-      { "title": "TODO: project name", "status": "personal", "summary": "TODO: what it is, what you did, what you learned.", "tags": ["TODO: tag", "TODO: tag"], "links": [] },
-      { "title": "TODO: project name", "status": "team", "summary": "TODO: what it is, what you did, what you learned.", "tags": ["TODO: tag", "TODO: tag"], "links": [] }
+      { "title": "Flutter application (commissioned)", "status": "professional", "summary": "An application I built with Flutter during my second year, to order. I delivered it successfully.", "tags": ["Flutter", "App development"], "links": [] },
+      { "title": "Computer games in Unity", "status": "personal", "summary": "While at school (grades 7–11) I developed computer games in Unity.", "tags": ["Unity", "Game development"], "links": [] }
     ]
   },
   "plans": {
-    "horizons": { "short": "Next 12 months", "mid": "2–4 years", "long": "Long term" },
+    "horizons": { "short": "Next 12 months", "mid": "2–4 years", "long": "Long term", "also": "Also on my list" },
     "items": [
-      { "horizon": "short", "title": "TODO: near-term goal", "text": "TODO: one or two sentences." },
-      { "horizon": "mid", "title": "TODO: mid-term goal", "text": "TODO: one or two sentences." },
-      { "horizon": "long", "title": "TODO: long-term goal", "text": "TODO: one or two sentences." }
+      { "horizon": "short", "title": "An internship or a job in my field", "text": "I want to find an internship or a job in my profession and finally start working on real projects. I am actively searching right now." },
+      { "horizon": "long", "title": "An influential person in programming", "text": "I want to break into the world of programming and become an influential person in this field." },
+      { "horizon": "also", "title": "Investing", "text": "I plan to start investing." }
     ],
-    "skills": ["TODO: skill", "TODO: skill", "TODO: skill", "TODO: skill"]
+    "skills": ["Web development", "Mobile development", "Flutter", "Kotlin"]
   }
 }
