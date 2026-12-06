@@ -35,7 +35,7 @@
   }
 
   // 2. Language: remember the choice, and route the root chooser page ------------------------
-  $$('.lang-switch a, .read-in a').forEach((link) => {
+  $$('.lang-switch a, .read-in a, .chooser-card').forEach((link) => {
     link.addEventListener('click', () => {
       const code = link.getAttribute('hreflang');
       if (LANGS.includes(code)) store.set('lang', code);

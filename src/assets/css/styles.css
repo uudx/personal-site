@@ -1303,6 +1303,27 @@ textarea:focus {
   }
 }
 
+/* 9. Print: nothing may stay invisible (reveal-on-scroll) and on-screen controls are dropped */
+@media print {
+  .will-reveal {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+
+  .skip-link,
+  .menu-btn,
+  .filters,
+  .lang-switch,
+  .site-nav,
+  .orb {
+    display: none !important;
+  }
+
+  .site-header {
+    position: static;
+  }
+}
+
 /* Collapsible navigation only when JavaScript is available */
 @media (max-width: 71.99rem) {
   .js .menu-btn {

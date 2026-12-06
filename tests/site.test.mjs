@@ -10,7 +10,7 @@ import {
   contrast, cssTokens, stripAtBlocks,
 } from './helpers.mjs';
 import { html, esc, fill } from '../src/templates/html.mjs';
-import { releaseProblems, checkParity } from '../build.mjs';
+import { releaseProblems, checkParity, contentProblems } from '../build.mjs';
 import { JS_SNIPPET, SNIPPET_HASH } from '../src/templates/layout.mjs';
 
 let site; // { out, files, pages: [{lang,id,file,html}], cfg, T }
@@ -113,6 +113,11 @@ test('T-05 language switch on every page leads to the same page in the other lan
     const current = links.filter((l) => l.attrs['aria-current'] === 'true');
     assert.equal(current.length, 1);
     assert.equal(current[0].attrs.hreflang, p.lang);
+  }
+  // The "Read this site in" group on the home page must lead to the same targets (review finding R-10).
+  for (const p of site.pages.filter((x) => x.id === 'home')) {
+    const readIn = findTags(block(p.html, /<div class="read-in"/, '</div>'), 'a');
+    assert.deepEqual(readIn.map((l) => l.attrs.href), site.cfg.languages.map((l) => `../${l.code}/index.html`), `${p.file}: read-in links`);
   }
 });
 
@@ -295,6 +300,34 @@ test('T-16 release gate refuses placeholders, missing contact method and non-htt
   assert.ok(dirty.some((p) => p.includes('siteUrl')));
   const clean = releaseProblems({ siteUrl: 'https://example.org', contact: { emailUser: 'me', emailDomain: 'example.org', links: [] } }, { en: { a: 'done' } });
   assert.deepEqual(clean, []);
+});
+
+test('T-19 release gate also rejects non-https / scheme-less links; content gate checks the {name} token (R-03, R-06)', () => {
+  const ok = { siteUrl: 'https://example.org', contact: { emailUser: 'me', emailDomain: 'example.org', links: [{ label: 'GitHub', url: 'https://github.com/me' }] } };
+  const T = (url) => ({ en: { projects: { items: [{ links: [{ label: 'Repo', url }] }] }, pages: { home: { h1: 'Hi, I am {name}' } } } });
+  assert.deepEqual(releaseProblems(ok, T('https://github.com/me/site')), []);
+  for (const bad of ['github.com/me/site', 'http://github.com/me', 'javascript:alert(1)', '//evil.example/x', '', 'https://']) {
+    assert.ok(releaseProblems(ok, T(bad)).some((p) => p.includes('absolute https')), `should reject "${bad}"`);
+  }
+  const badContact = { ...ok, contact: { ...ok.contact, links: [{ label: 'X', url: 'x.com/me' }] } };
+  assert.ok(releaseProblems(badContact, T('https://github.com/me')).some((p) => p.includes('config.contact.links[0]')));
+  assert.deepEqual(contentProblems(ok, T('https://a.example')), []);
+  const missing = { en: { pages: { home: { h1: 'Hi!' } } } };
+  const twice = { en: { pages: { home: { h1: '{name} and {name}' } } } };
+  assert.equal(contentProblems(ok, missing).length, 1);
+  assert.equal(contentProblems(ok, twice).length, 1);
+});
+
+test('T-20 print stylesheet reveals scroll-reveal content and drops screen-only controls (R-04)', async () => {
+  const css = await readText(path.join(ROOT, 'src/assets/css/styles.css'));
+  const print = /@media print\s*\{([\s\S]*)\}\s*$/.exec(css)?.[1] ?? '';
+  assert.match(print, /\.will-reveal\s*\{[^}]*opacity:\s*1\s*!important/, 'will-reveal must be visible when printing');
+  assert.match(print, /\.menu-btn[\s\S]*display:\s*none/);
+});
+
+test('T-21 the language chosen on the root chooser is remembered like the other switches (R-07)', async () => {
+  const js = await readText(path.join(ROOT, 'src/assets/js/main.js'));
+  assert.match(js, /\$\$\('[^']*\.chooser-card[^']*'\)/);
 });
 
 test('T-17 root language chooser and multilingual 404 page work without JavaScript (FR-08, FR-12)', async () => {

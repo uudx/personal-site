@@ -7,7 +7,7 @@ import { build } from '../build.mjs';
 
 export const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 export const readText = (file) => readFile(file, 'utf8');
-export const readJson = async (file) => JSON.parse((await readText(file)).replace(/^﻿/, ''));
+export const readJson = async (file) => JSON.parse((await readText(file)).replace(/^\p{Cf}/u, '')); // \p{Cf} includes the byte-order mark U+FEFF
 
 /** Build the site into a throw-away folder. */
 export async function buildToTemp(options = {}) {
