@@ -1,0 +1,232 @@
+{
+  "site": {
+    "footerNote": "ҚБТУ-дағы оқу жобасы ретінде код жазуға арналған жасанды интеллект көмекшісінің көмегімен жасалған; автор тексеріп, қолдау көрсетіп отырады.",
+    "updated": "Соңғы жаңарту",
+    "backToTop": "Жоғарыға",
+    "license": "Код: MIT лицензиясы. Мәтіндер мен фотосуреттер © {name}."
+  },
+  "ui": {
+    "skip": "Негізгі мазмұнға өту",
+    "menu": "Мәзір",
+    "menuOpen": "Мәзірді ашу",
+    "menuClose": "Мәзірді жабу",
+    "mainNav": "Негізгі навигация",
+    "langNav": "Тіл",
+    "footerNav": "Төменгі сілтемелер",
+    "homeLabel": "{name} — басты бет",
+    "external": "жаңа қойындыда ашылады"
+  },
+  "nav": {
+    "home": "Басты бет",
+    "education": "Білім",
+    "learning": "Оқу",
+    "beyond": "Оқудан тыс",
+    "projects": "Жобалар",
+    "plans": "Жоспарлар",
+    "contact": "Байланыс"
+  },
+  "chooser": {
+    "title": "Тілді таңдаңыз",
+    "hint": "Сайт үш тілде қолжетімді."
+  },
+  "notFound": {
+    "title": "Бет табылмады",
+    "text": "Мекенжай қате терілген немесе бет басқа жерге көшірілген болуы мүмкін.",
+    "home": "Басты бетке өту"
+  },
+  "pages": {
+    "home": {
+      "title": "Басты бет",
+      "description": "{name} жеке сайты: ҚБТУ-дағы білім, оқу портфолиосы, жобалар және жоспарлар.",
+      "eyebrow": "Жеке сайт",
+      "h1": "Сәлем, мен {name}",
+      "ctaPrimary": "Менің білімім",
+      "ctaSecondary": "Хабарласу",
+      "readIn": "Сайтты мына тілде оқу:",
+      "glanceTitle": "Қысқаша",
+      "glanceLabels": { "university": "Университет", "major": "Мамандық", "year": "Оқу курсы", "school": "Бұрынғы мектеп" },
+      "exploreTitle": "Сайт бөлімдері",
+      "cards": {
+        "education": "Университет, мамандық және одан бұрынғы мектеп.",
+        "learning": "Өткен пәндер және әрқайсысынан алған білімім.",
+        "beyond": "Хобби, жетістіктер және дәрістен тыс қызмет.",
+        "projects": "Жасаған жұмыстарым, әрқайсысының шынайы мәртебесімен.",
+        "plans": "Оқу мен жұмыста келесі мақсаттарым.",
+        "contact": "Менімен қалай байланысуға болады және деректеріңізге қалай қарайтыным."
+      }
+    },
+    "education": {
+      "title": "Білім",
+      "description": "Университет, мамандық және бұрынғы мектеп.",
+      "h1": "Білім",
+      "lead": "Қазірге дейінгі жол: мектептен университетке дейін.",
+      "labels": { "period": "Жылдар", "programme": "Бағдарлама", "place": "Орны", "highlights": "Негізгі тұстар" }
+    },
+    "learning": {
+      "title": "Оқу",
+      "description": "Өткен пәндер және олардан алған білімім.",
+      "h1": "Оқу портфолиосы",
+      "lead": "Өткен пәндерден таңдама, шынайы сипаттамасымен: бағасыз, тек шынымен істей алатыным ғана.",
+      "filterLabel": "Пәндерді санат бойынша сүзу",
+      "filterAll": "Барлығы",
+      "showing": "Көрсетілді:",
+      "termLabel": "Семестр",
+      "skillsLabel": "Дағдылар"
+    },
+    "beyond": {
+      "title": "Оқудан тыс",
+      "description": "Хобби, жетістіктер және сабақтан тыс қызмет.",
+      "h1": "Оқудан тыс",
+      "lead": "Дәрістен тыс уақытым немен өтеді.",
+      "hobbiesTitle": "Хоббилер",
+      "achievementsTitle": "Жетістіктер",
+      "activitiesTitle": "Сабақтан тыс қызмет"
+    },
+    "projects": {
+      "title": "Жобалар",
+      "description": "Жобалар және дағдыларымның дәлелі, шынайы мәртебесімен.",
+      "h1": "Жобалар",
+      "lead": "Әр жоба өзінің нақты түрін көрсетеді (оқу, жеке немесе тұжырымдама), ал сілтеме тек жариялау қауіпсіз болғанда беріледі.",
+      "noLink": "Ашық сілтеме жоқ"
+    },
+    "plans": {
+      "title": "Жоспарлар",
+      "description": "Болашақтағы оқу және мансап жоспарларым.",
+      "h1": "Келесі қадам",
+      "lead": "Жоспарлар өзгеруі мүмкін; бұл — қазіргі бағытым.",
+      "skillsTitle": "Дамытқым келетін дағдылар"
+    },
+    "contact": {
+      "title": "Байланыс",
+      "description": "Менімен байланысу және сайттың жеке деректермен қалай жұмыс істейтінін білу.",
+      "h1": "Менімен байланысу",
+      "lead": "Қысқа хабарлама жазыңыз. Ол сіздің өз пошта қолданбаңызда қолжазба болып ашылады, сондықтан сайтта ештеңе сақталмайды.",
+      "channelsTitle": "Байланыстың басқа жолдары",
+      "emailLabel": "Эл. пошта",
+      "emailReveal": "Пошта мекенжайын көрсету",
+      "note": "Тек жария етуге таңдалған байланыс деректері ғана көрсетіледі. Телефон нөмірі мен үй мекенжайы сайтта әдейі жоқ."
+    }
+  },
+  "form": {
+    "title": "Хабарлама жіберу",
+    "noscript": "Байланыс формасына JavaScript қажет. Осы беттегі кәсіби сілтемелерді пайдаланыңыз.",
+    "name": "Атыңыз",
+    "email": "Электрондық пошта мекенжайыңыз",
+    "subject": "Тақырып",
+    "message": "Хабарлама",
+    "consent": "Хабарламам өз пошта қолданбамнан жіберілетінін және бұл сайтта сақталмайтынын түсінемін.",
+    "submit": "Хат қолжазбасын жасау",
+    "copy": "Мекенжайды көшіру",
+    "copied": "Көшірілді",
+    "subjectDefault": "Сайтыңыздан хабарлама",
+    "success": "Қазір пошта қолданбасы дайын қолжазбамен ашылуы керек. Ештеңе болмаса, осы беттегі электрондық пошта мекенжайын көрсетіп, маған тікелей жазыңыз.",
+    "errors": {
+      "required": "Бұл өрісті толтырыңыз.",
+      "email": "Жарамды электрондық пошта мекенжайын енгізіңіз, мысалы name@example.com.",
+      "min": "Кемінде {min} таңба жазыңыз.",
+      "max": "Ең көбі {max} таңба пайдаланыңыз.",
+      "consent": "Жалғастыру үшін растаңыз.",
+      "summary": "Кейбір өрістерді түзету керек."
+    }
+  },
+  "privacy": {
+    "title": "Құпиялылық туралы мәлімдеме",
+    "intro": "Қысқасы: бұл сайт сіз туралы ештеңе жинамайды. Толығырақ төменде.",
+    "items": [
+      { "title": "Сайт нені сақтайды", "text": "Cookie файлдары, аналитика, жарнама, үшінші тарап скрипттері, қаріптері мен трекерлері жоқ. Таңдаған тіліңіз тек өз браузеріңізде (жергілікті жадта) сақталады және құрылғыңыздан шықпайды." },
+      { "title": "Байланыс формасы", "text": "Форма серверге ештеңе жібермейді. Ол сіздің өз пошта қолданбаңызда хаттың қолжазбасын дайындайды, ал жіберу-жібермеуді өзіңіз шешесіз." },
+      { "title": "Өзім туралы нені жариялаймын", "text": "Тек жариялауға өзім таңдаған мәліметтерді: білім, қызығушылықтар, жобалар және жоспарлар. Телефон нөмірін, үй мекенжайын, жеке басты куәландыратын нөмірлерді, бағаларды және құжаттарды жарияламаймын." },
+      { "title": "Басқа адамдар", "text": "Басқа адамдардың фотосуреттерін және жеке деректерін олардың рұқсатынсыз жарияламаймын." },
+      { "title": "Хостинг", "text": "Сайт InfinityFree-де орналасқан. Кез келген хостинг сияқты, ол IP мекенжайлары сияқты стандартты техникалық серверлік журналдарды жүргізуі мүмкін." },
+      { "title": "Түзету және жою", "text": "Сайттағы бір нәрсе сізге қатысты болып, оны түзеткіңіз немесе жойғыңыз келсе, маған жазыңыз — мен қарастырамын." }
+    ]
+  },
+  "accessibility": {
+    "title": "Қолжетімділік",
+    "text": "Мен WCAG 2.2 AA деңгейіне ұмтыламын: сайтты пернетақтамен пайдалануға болады, анимацияны азайту параметрін ескереді, түс контрастын жеткілікті деңгейде ұстайды және суреттерге мәтіндік баламалар береді. Кедергіге тап болсаңыз, байланыс формасы арқылы хабарлаңыз."
+  },
+  "profile": {
+    "name": "Нұржан Амамбай",
+    "headline": "TODO: one-line headline, e.g. role or focus",
+    "intro": "TODO: two or three sentences about who you are and what you are working towards.",
+    "photoAlt": "Портрет: Нұржан Амамбай, бас пен иық, қысқа қара шаш, қара футболка, ақ фон.",
+    "glance": {
+      "university": "TODO: Kazakh-British Technical University (KBTU)",
+      "major": "TODO: your major",
+      "year": "TODO: year of study",
+      "school": "TODO: previous high school"
+    }
+  },
+  "education": {
+    "items": [
+      {
+        "period": "TODO: years",
+        "institution": "TODO: Kazakh-British Technical University (KBTU)",
+        "place": "TODO: city, country",
+        "programme": "TODO: major",
+        "summary": "TODO: two or three sentences about your studies.",
+        "highlights": ["TODO: highlight one", "TODO: highlight two"]
+      },
+      {
+        "period": "TODO: years",
+        "institution": "TODO: previous high school",
+        "place": "TODO: city, country",
+        "programme": "TODO: profile or programme",
+        "summary": "TODO: two or three sentences about your school years.",
+        "highlights": ["TODO: highlight one", "TODO: highlight two"]
+      }
+    ]
+  },
+  "learning": {
+    "categories": [
+      { "id": "programming", "label": "Бағдарламалау" },
+      { "id": "math", "label": "Математика" },
+      { "id": "systems", "label": "Жүйелер және деректер" },
+      { "id": "engineering", "label": "Бағдарламалық инженерия" },
+      { "id": "other", "label": "Басқа" }
+    ],
+    "subjects": [
+      { "title": "TODO: course title", "category": "programming", "term": "TODO: term", "description": "TODO: an accurate two-sentence description of the course and what you did.", "skills": ["TODO: skill", "TODO: skill"] },
+      { "title": "TODO: course title", "category": "systems", "term": "TODO: term", "description": "TODO: an accurate two-sentence description of the course and what you did.", "skills": ["TODO: skill", "TODO: skill"] },
+      { "title": "TODO: course title", "category": "engineering", "term": "TODO: term", "description": "TODO: an accurate two-sentence description of the course and what you did.", "skills": ["TODO: skill", "TODO: skill"] }
+    ]
+  },
+  "beyond": {
+    "hobbies": [
+      { "title": "TODO: hobby", "text": "TODO: one or two sentences." },
+      { "title": "TODO: hobby", "text": "TODO: one or two sentences." },
+      { "title": "TODO: hobby", "text": "TODO: one or two sentences." }
+    ],
+    "achievements": [
+      { "when": "TODO: year", "title": "TODO: achievement", "text": "TODO: one or two sentences." },
+      { "when": "TODO: year", "title": "TODO: achievement", "text": "TODO: one or two sentences." }
+    ],
+    "activities": [
+      { "when": "TODO: years", "role": "TODO: role", "org": "TODO: club or organisation", "text": "TODO: one or two sentences." },
+      { "when": "TODO: years", "role": "TODO: role", "org": "TODO: club or organisation", "text": "TODO: one or two sentences." }
+    ]
+  },
+  "projects": {
+    "statuses": {
+      "academic": "Оқу жобасы",
+      "team": "Командалық жоба",
+      "personal": "Жеке жоба",
+      "concept": "Тұжырымдама",
+      "professional": "Жұмыс жобасы (жабық)"
+    },
+    "items": [
+      { "title": "TODO: project name", "status": "academic", "summary": "TODO: what it is, what you did, what you learned.", "tags": ["TODO: tag", "TODO: tag"], "links": [] },
+      { "title": "TODO: project name", "status": "personal", "summary": "TODO: what it is, what you did, what you learned.", "tags": ["TODO: tag", "TODO: tag"], "links": [] },
+      { "title": "TODO: project name", "status": "team", "summary": "TODO: what it is, what you did, what you learned.", "tags": ["TODO: tag", "TODO: tag"], "links": [] }
+    ]
+  },
+  "plans": {
+    "horizons": { "short": "Келесі 12 ай", "mid": "2–4 жыл", "long": "Ұзақ мерзімде" },
+    "items": [
+      { "horizon": "short", "title": "TODO: near-term goal", "text": "TODO: one or two sentences." },
+      { "horizon": "mid", "title": "TODO: mid-term goal", "text": "TODO: one or two sentences." },
+      { "horizon": "long", "title": "TODO: long-term goal", "text": "TODO: one or two sentences." }
+    ],
+    "skills": ["TODO: skill", "TODO: skill", "TODO: skill", "TODO: skill"]
+  }
+}

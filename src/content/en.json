@@ -1,0 +1,232 @@
+{
+  "site": {
+    "footerNote": "Built as a coursework project at KBTU with the help of an AI coding assistant; reviewed and maintained by the author.",
+    "updated": "Last updated",
+    "backToTop": "Back to top",
+    "license": "Code: MIT licence. Text and photos © {name}."
+  },
+  "ui": {
+    "skip": "Skip to main content",
+    "menu": "Menu",
+    "menuOpen": "Open the menu",
+    "menuClose": "Close the menu",
+    "mainNav": "Main navigation",
+    "langNav": "Language",
+    "footerNav": "Footer links",
+    "homeLabel": "{name} — home page",
+    "external": "opens in a new tab"
+  },
+  "nav": {
+    "home": "Home",
+    "education": "Education",
+    "learning": "Learning",
+    "beyond": "Beyond class",
+    "projects": "Projects",
+    "plans": "Plans",
+    "contact": "Contact"
+  },
+  "chooser": {
+    "title": "Choose your language",
+    "hint": "The website is available in three languages."
+  },
+  "notFound": {
+    "title": "Page not found",
+    "text": "The address may be mistyped, or the page has moved.",
+    "home": "Go to the home page"
+  },
+  "pages": {
+    "home": {
+      "title": "Home",
+      "description": "Personal website of {name}: education at KBTU, learning portfolio, projects and plans.",
+      "eyebrow": "Personal website",
+      "h1": "Hi, I'm {name}",
+      "ctaPrimary": "See my education",
+      "ctaSecondary": "Get in touch",
+      "readIn": "Read this site in:",
+      "glanceTitle": "At a glance",
+      "glanceLabels": { "university": "University", "major": "Major", "year": "Year of study", "school": "Previous school" },
+      "exploreTitle": "Explore the site",
+      "cards": {
+        "education": "The university, my major and the school before it.",
+        "learning": "Courses I have completed and what each one taught me.",
+        "beyond": "Hobbies, achievements and activities outside lectures.",
+        "projects": "What I have built, each with its real status.",
+        "plans": "Where I want to study and work next.",
+        "contact": "How to reach me, and how I treat your data."
+      }
+    },
+    "education": {
+      "title": "Education",
+      "description": "The university, major and previous high school.",
+      "h1": "Education",
+      "lead": "The path so far: from school to university.",
+      "labels": { "period": "Years", "programme": "Programme", "place": "Location", "highlights": "Highlights" }
+    },
+    "learning": {
+      "title": "Learning",
+      "description": "Completed subjects and what I learned from them.",
+      "h1": "Learning portfolio",
+      "lead": "A selection of completed subjects with honest descriptions: no grades, only what I can actually do.",
+      "filterLabel": "Filter subjects by category",
+      "filterAll": "All",
+      "showing": "Showing:",
+      "termLabel": "Term",
+      "skillsLabel": "Skills"
+    },
+    "beyond": {
+      "title": "Beyond class",
+      "description": "Hobbies, achievements and extracurricular activities.",
+      "h1": "Beyond class",
+      "lead": "What fills my time outside lectures.",
+      "hobbiesTitle": "Hobbies",
+      "achievementsTitle": "Achievements",
+      "activitiesTitle": "Extracurricular activities"
+    },
+    "projects": {
+      "title": "Projects",
+      "description": "Projects and evidence of my skills, each with its real status.",
+      "h1": "Projects",
+      "lead": "Every project says what it really is (coursework, personal or concept) and links appear only when publishing is safe.",
+      "noLink": "No public link"
+    },
+    "plans": {
+      "title": "Plans",
+      "description": "My future study and career plans.",
+      "h1": "What's next",
+      "lead": "Plans can change; this is my current direction.",
+      "skillsTitle": "Skills I want to build"
+    },
+    "contact": {
+      "title": "Contact",
+      "description": "Contact me, and read how this website handles personal data.",
+      "h1": "Get in touch",
+      "lead": "Write a short message. It opens as a draft in your own email app, so nothing is stored on this website.",
+      "channelsTitle": "Other ways to reach me",
+      "emailLabel": "Email",
+      "emailReveal": "Show email address",
+      "note": "I share only the contact details I am comfortable making public. There is no phone number or home address on this site on purpose."
+    }
+  },
+  "form": {
+    "title": "Send a message",
+    "noscript": "The contact form needs JavaScript. Please use the professional links on this page instead.",
+    "name": "Your name",
+    "email": "Your email address",
+    "subject": "Subject",
+    "message": "Message",
+    "consent": "I understand that my message is sent from my own email app and is not stored on this website.",
+    "submit": "Create email draft",
+    "copy": "Copy email address",
+    "copied": "Copied",
+    "subjectDefault": "Message from your website",
+    "success": "Your email app should now open with a ready draft. If nothing happened, show the email address on this page and write to me directly.",
+    "errors": {
+      "required": "Please fill in this field.",
+      "email": "Enter a valid email address, for example name@example.com.",
+      "min": "Please write at least {min} characters.",
+      "max": "Please use at most {max} characters.",
+      "consent": "Please confirm to continue.",
+      "summary": "Some fields need your attention."
+    }
+  },
+  "privacy": {
+    "title": "Privacy statement",
+    "intro": "Short version: this website collects nothing about you. Details below.",
+    "items": [
+      { "title": "What the site stores", "text": "No cookies, no analytics, no advertising and no third-party scripts, fonts or trackers. Your language choice is remembered only in your own browser (local storage) and never leaves your device." },
+      { "title": "Contact form", "text": "The form sends nothing to a server. It prepares a draft in your own email app, and you decide whether to send it." },
+      { "title": "What I publish about myself", "text": "Only information I have chosen to make public: education, interests, projects and plans. I do not publish my phone number, home address, ID numbers, grades or documents." },
+      { "title": "Other people", "text": "I do not publish photos or personal details of other people without their permission." },
+      { "title": "Hosting", "text": "The site is hosted by InfinityFree. Like any web host, it may keep standard technical server logs, such as IP addresses." },
+      { "title": "Corrections and removal", "text": "If something on this site concerns you and you would like it corrected or removed, write to me and I will act on it." }
+    ]
+  },
+  "accessibility": {
+    "title": "Accessibility",
+    "text": "I aim for WCAG 2.2 level AA: the site can be used with a keyboard, respects reduced-motion settings, keeps sufficient colour contrast and gives images text alternatives. If you meet a barrier, please tell me through the contact form."
+  },
+  "profile": {
+    "name": "Nurzhan Amambay",
+    "headline": "TODO: one-line headline, e.g. role or focus",
+    "intro": "TODO: two or three sentences about who you are and what you are working towards.",
+    "photoAlt": "Portrait of Nurzhan Amambay: head and shoulders, short dark hair, black T-shirt, plain white background.",
+    "glance": {
+      "university": "TODO: Kazakh-British Technical University (KBTU)",
+      "major": "TODO: your major",
+      "year": "TODO: year of study",
+      "school": "TODO: previous high school"
+    }
+  },
+  "education": {
+    "items": [
+      {
+        "period": "TODO: years",
+        "institution": "TODO: Kazakh-British Technical University (KBTU)",
+        "place": "TODO: city, country",
+        "programme": "TODO: major",
+        "summary": "TODO: two or three sentences about your studies.",
+        "highlights": ["TODO: highlight one", "TODO: highlight two"]
+      },
+      {
+        "period": "TODO: years",
+        "institution": "TODO: previous high school",
+        "place": "TODO: city, country",
+        "programme": "TODO: profile or programme",
+        "summary": "TODO: two or three sentences about your school years.",
+        "highlights": ["TODO: highlight one", "TODO: highlight two"]
+      }
+    ]
+  },
+  "learning": {
+    "categories": [
+      { "id": "programming", "label": "Programming" },
+      { "id": "math", "label": "Mathematics" },
+      { "id": "systems", "label": "Systems and data" },
+      { "id": "engineering", "label": "Software engineering" },
+      { "id": "other", "label": "Other" }
+    ],
+    "subjects": [
+      { "title": "TODO: course title", "category": "programming", "term": "TODO: term", "description": "TODO: an accurate two-sentence description of the course and what you did.", "skills": ["TODO: skill", "TODO: skill"] },
+      { "title": "TODO: course title", "category": "systems", "term": "TODO: term", "description": "TODO: an accurate two-sentence description of the course and what you did.", "skills": ["TODO: skill", "TODO: skill"] },
+      { "title": "TODO: course title", "category": "engineering", "term": "TODO: term", "description": "TODO: an accurate two-sentence description of the course and what you did.", "skills": ["TODO: skill", "TODO: skill"] }
+    ]
+  },
+  "beyond": {
+    "hobbies": [
+      { "title": "TODO: hobby", "text": "TODO: one or two sentences." },
+      { "title": "TODO: hobby", "text": "TODO: one or two sentences." },
+      { "title": "TODO: hobby", "text": "TODO: one or two sentences." }
+    ],
+    "achievements": [
+      { "when": "TODO: year", "title": "TODO: achievement", "text": "TODO: one or two sentences." },
+      { "when": "TODO: year", "title": "TODO: achievement", "text": "TODO: one or two sentences." }
+    ],
+    "activities": [
+      { "when": "TODO: years", "role": "TODO: role", "org": "TODO: club or organisation", "text": "TODO: one or two sentences." },
+      { "when": "TODO: years", "role": "TODO: role", "org": "TODO: club or organisation", "text": "TODO: one or two sentences." }
+    ]
+  },
+  "projects": {
+    "statuses": {
+      "academic": "Coursework",
+      "team": "Team project",
+      "personal": "Personal project",
+      "concept": "Concept",
+      "professional": "Professional (private)"
+    },
+    "items": [
+      { "title": "TODO: project name", "status": "academic", "summary": "TODO: what it is, what you did, what you learned.", "tags": ["TODO: tag", "TODO: tag"], "links": [] },
+      { "title": "TODO: project name", "status": "personal", "summary": "TODO: what it is, what you did, what you learned.", "tags": ["TODO: tag", "TODO: tag"], "links": [] },
+      { "title": "TODO: project name", "status": "team", "summary": "TODO: what it is, what you did, what you learned.", "tags": ["TODO: tag", "TODO: tag"], "links": [] }
+    ]
+  },
+  "plans": {
+    "horizons": { "short": "Next 12 months", "mid": "2–4 years", "long": "Long term" },
+    "items": [
+      { "horizon": "short", "title": "TODO: near-term goal", "text": "TODO: one or two sentences." },
+      { "horizon": "mid", "title": "TODO: mid-term goal", "text": "TODO: one or two sentences." },
+      { "horizon": "long", "title": "TODO: long-term goal", "text": "TODO: one or two sentences." }
+    ],
+    "skills": ["TODO: skill", "TODO: skill", "TODO: skill", "TODO: skill"]
+  }
+}

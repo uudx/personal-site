@@ -1,0 +1,232 @@
+{
+  "site": {
+    "footerNote": "Создан как учебный проект в КБТУ при помощи ИИ-ассистента для написания кода; проверен и поддерживается автором.",
+    "updated": "Обновлено",
+    "backToTop": "Наверх",
+    "license": "Код: лицензия MIT. Тексты и фотографии © {name}."
+  },
+  "ui": {
+    "skip": "Перейти к основному содержимому",
+    "menu": "Меню",
+    "menuOpen": "Открыть меню",
+    "menuClose": "Закрыть меню",
+    "mainNav": "Основная навигация",
+    "langNav": "Язык",
+    "footerNav": "Ссылки внизу страницы",
+    "homeLabel": "{name} — главная страница",
+    "external": "откроется в новой вкладке"
+  },
+  "nav": {
+    "home": "Главная",
+    "education": "Образование",
+    "learning": "Учёба",
+    "beyond": "Вне учёбы",
+    "projects": "Проекты",
+    "plans": "Планы",
+    "contact": "Контакты"
+  },
+  "chooser": {
+    "title": "Выберите язык",
+    "hint": "Сайт доступен на трёх языках."
+  },
+  "notFound": {
+    "title": "Страница не найдена",
+    "text": "Возможно, адрес набран с ошибкой или страница была перемещена.",
+    "home": "На главную"
+  },
+  "pages": {
+    "home": {
+      "title": "Главная",
+      "description": "Личный сайт: {name}. Образование в КБТУ, учебное портфолио, проекты и планы.",
+      "eyebrow": "Личный сайт",
+      "h1": "Привет, я {name}",
+      "ctaPrimary": "Моё образование",
+      "ctaSecondary": "Связаться",
+      "readIn": "Читать сайт на языке:",
+      "glanceTitle": "Коротко",
+      "glanceLabels": { "university": "Университет", "major": "Специальность", "year": "Курс", "school": "Предыдущая школа" },
+      "exploreTitle": "Разделы сайта",
+      "cards": {
+        "education": "Университет, специальность и школа, которая была до него.",
+        "learning": "Пройденные предметы и то, чему каждый из них научил.",
+        "beyond": "Увлечения, достижения и занятия вне лекций.",
+        "projects": "Мои работы, каждая с честной пометкой о статусе.",
+        "plans": "Куда я хочу двигаться дальше в учёбе и работе.",
+        "contact": "Как со мной связаться и как я отношусь к вашим данным."
+      }
+    },
+    "education": {
+      "title": "Образование",
+      "description": "Университет, специальность и предыдущая школа.",
+      "h1": "Образование",
+      "lead": "Путь на данный момент: от школы до университета.",
+      "labels": { "period": "Годы", "programme": "Программа", "place": "Место", "highlights": "Главное" }
+    },
+    "learning": {
+      "title": "Учёба",
+      "description": "Пройденные предметы и полученные знания.",
+      "h1": "Учебное портфолио",
+      "lead": "Подборка пройденных предметов с честными описаниями: без оценок, только то, что я действительно умею.",
+      "filterLabel": "Фильтр предметов по категории",
+      "filterAll": "Все",
+      "showing": "Показано:",
+      "termLabel": "Семестр",
+      "skillsLabel": "Навыки"
+    },
+    "beyond": {
+      "title": "Вне учёбы",
+      "description": "Увлечения, достижения и внеучебная деятельность.",
+      "h1": "Вне учёбы",
+      "lead": "Чем занято моё время вне лекций.",
+      "hobbiesTitle": "Увлечения",
+      "achievementsTitle": "Достижения",
+      "activitiesTitle": "Внеучебная деятельность"
+    },
+    "projects": {
+      "title": "Проекты",
+      "description": "Проекты и подтверждения навыков с их реальным статусом.",
+      "h1": "Проекты",
+      "lead": "Каждый проект честно назван тем, что он есть (учебный, личный или концепт), а ссылки даются только там, где публикация безопасна.",
+      "noLink": "Публичной ссылки нет"
+    },
+    "plans": {
+      "title": "Планы",
+      "description": "Мои планы на дальнейшую учёбу и карьеру.",
+      "h1": "Что дальше",
+      "lead": "Планы могут меняться; это моё текущее направление.",
+      "skillsTitle": "Навыки, которые хочу развивать"
+    },
+    "contact": {
+      "title": "Контакты",
+      "description": "Связаться со мной и узнать, как сайт обращается с персональными данными.",
+      "h1": "Связаться со мной",
+      "lead": "Напишите короткое сообщение. Оно откроется черновиком в вашей почтовой программе, поэтому на сайте ничего не сохраняется.",
+      "channelsTitle": "Другие способы связи",
+      "emailLabel": "Эл. почта",
+      "emailReveal": "Показать адрес эл. почты",
+      "note": "Публикуются только контакты, выбранные мной для публичного доступа. Номера телефона и домашнего адреса на сайте нет — так задумано."
+    }
+  },
+  "form": {
+    "title": "Отправить сообщение",
+    "noscript": "Для формы связи нужен JavaScript. Воспользуйтесь профессиональными ссылками на этой странице.",
+    "name": "Ваше имя",
+    "email": "Ваш адрес эл. почты",
+    "subject": "Тема",
+    "message": "Сообщение",
+    "consent": "Я понимаю, что сообщение отправляется из моей почтовой программы и не сохраняется на этом сайте.",
+    "submit": "Создать черновик письма",
+    "copy": "Скопировать адрес",
+    "copied": "Скопировано",
+    "subjectDefault": "Сообщение с вашего сайта",
+    "success": "Сейчас должна открыться почтовая программа с готовым черновиком. Если ничего не произошло, покажите адрес эл. почты на этой странице и напишите мне напрямую.",
+    "errors": {
+      "required": "Заполните это поле.",
+      "email": "Введите корректный адрес эл. почты, например name@example.com.",
+      "min": "Напишите не менее {min} символов.",
+      "max": "Используйте не более {max} символов.",
+      "consent": "Подтвердите, чтобы продолжить.",
+      "summary": "Некоторые поля нужно исправить."
+    }
+  },
+  "privacy": {
+    "title": "Заявление о конфиденциальности",
+    "intro": "Коротко: этот сайт ничего о вас не собирает. Подробности ниже.",
+    "items": [
+      { "title": "Что хранит сайт", "text": "Никаких cookie, аналитики, рекламы, сторонних скриптов, шрифтов и трекеров. Выбранный язык запоминается только в вашем браузере (локальное хранилище) и не покидает ваше устройство." },
+      { "title": "Форма связи", "text": "Форма ничего не отправляет на сервер. Она готовит черновик письма в вашей почтовой программе, а отправлять его или нет — решаете вы." },
+      { "title": "Что публикуется обо мне", "text": "Только сведения, выбранные мной для публикации: образование, интересы, проекты и планы. Номер телефона, домашний адрес, идентификационные номера, оценки и документы не публикуются." },
+      { "title": "Другие люди", "text": "Фотографии и личные данные других людей публикуются только с их разрешения." },
+      { "title": "Хостинг", "text": "Сайт размещён на InfinityFree. Как и любой хостинг, он может вести стандартные технические журналы сервера, например с IP-адресами." },
+      { "title": "Исправление и удаление", "text": "Если что-то на сайте касается вас и вы хотите это исправить или удалить, напишите мне — я займусь этим." }
+    ]
+  },
+  "accessibility": {
+    "title": "Доступность",
+    "text": "Я стремлюсь к уровню WCAG 2.2 AA: сайтом можно пользоваться с клавиатуры, он учитывает настройку уменьшения анимации, сохраняет достаточный цветовой контраст и снабжает изображения текстовыми альтернативами. Если вы столкнулись с препятствием, сообщите мне через форму связи."
+  },
+  "profile": {
+    "name": "Нуржан Амамбай",
+    "headline": "TODO: one-line headline, e.g. role or focus",
+    "intro": "TODO: two or three sentences about who you are and what you are working towards.",
+    "photoAlt": "Портрет: Нуржан Амамбай, голова и плечи, короткие тёмные волосы, чёрная футболка, белый фон.",
+    "glance": {
+      "university": "TODO: Kazakh-British Technical University (KBTU)",
+      "major": "TODO: your major",
+      "year": "TODO: year of study",
+      "school": "TODO: previous high school"
+    }
+  },
+  "education": {
+    "items": [
+      {
+        "period": "TODO: years",
+        "institution": "TODO: Kazakh-British Technical University (KBTU)",
+        "place": "TODO: city, country",
+        "programme": "TODO: major",
+        "summary": "TODO: two or three sentences about your studies.",
+        "highlights": ["TODO: highlight one", "TODO: highlight two"]
+      },
+      {
+        "period": "TODO: years",
+        "institution": "TODO: previous high school",
+        "place": "TODO: city, country",
+        "programme": "TODO: profile or programme",
+        "summary": "TODO: two or three sentences about your school years.",
+        "highlights": ["TODO: highlight one", "TODO: highlight two"]
+      }
+    ]
+  },
+  "learning": {
+    "categories": [
+      { "id": "programming", "label": "Программирование" },
+      { "id": "math", "label": "Математика" },
+      { "id": "systems", "label": "Системы и данные" },
+      { "id": "engineering", "label": "Программная инженерия" },
+      { "id": "other", "label": "Другое" }
+    ],
+    "subjects": [
+      { "title": "TODO: course title", "category": "programming", "term": "TODO: term", "description": "TODO: an accurate two-sentence description of the course and what you did.", "skills": ["TODO: skill", "TODO: skill"] },
+      { "title": "TODO: course title", "category": "systems", "term": "TODO: term", "description": "TODO: an accurate two-sentence description of the course and what you did.", "skills": ["TODO: skill", "TODO: skill"] },
+      { "title": "TODO: course title", "category": "engineering", "term": "TODO: term", "description": "TODO: an accurate two-sentence description of the course and what you did.", "skills": ["TODO: skill", "TODO: skill"] }
+    ]
+  },
+  "beyond": {
+    "hobbies": [
+      { "title": "TODO: hobby", "text": "TODO: one or two sentences." },
+      { "title": "TODO: hobby", "text": "TODO: one or two sentences." },
+      { "title": "TODO: hobby", "text": "TODO: one or two sentences." }
+    ],
+    "achievements": [
+      { "when": "TODO: year", "title": "TODO: achievement", "text": "TODO: one or two sentences." },
+      { "when": "TODO: year", "title": "TODO: achievement", "text": "TODO: one or two sentences." }
+    ],
+    "activities": [
+      { "when": "TODO: years", "role": "TODO: role", "org": "TODO: club or organisation", "text": "TODO: one or two sentences." },
+      { "when": "TODO: years", "role": "TODO: role", "org": "TODO: club or organisation", "text": "TODO: one or two sentences." }
+    ]
+  },
+  "projects": {
+    "statuses": {
+      "academic": "Учебный проект",
+      "team": "Командный проект",
+      "personal": "Личный проект",
+      "concept": "Концепт",
+      "professional": "Рабочий (закрытый)"
+    },
+    "items": [
+      { "title": "TODO: project name", "status": "academic", "summary": "TODO: what it is, what you did, what you learned.", "tags": ["TODO: tag", "TODO: tag"], "links": [] },
+      { "title": "TODO: project name", "status": "personal", "summary": "TODO: what it is, what you did, what you learned.", "tags": ["TODO: tag", "TODO: tag"], "links": [] },
+      { "title": "TODO: project name", "status": "team", "summary": "TODO: what it is, what you did, what you learned.", "tags": ["TODO: tag", "TODO: tag"], "links": [] }
+    ]
+  },
+  "plans": {
+    "horizons": { "short": "Ближайший год", "mid": "2–4 года", "long": "Долгосрочно" },
+    "items": [
+      { "horizon": "short", "title": "TODO: near-term goal", "text": "TODO: one or two sentences." },
+      { "horizon": "mid", "title": "TODO: mid-term goal", "text": "TODO: one or two sentences." },
+      { "horizon": "long", "title": "TODO: long-term goal", "text": "TODO: one or two sentences." }
+    ],
+    "skills": ["TODO: skill", "TODO: skill", "TODO: skill", "TODO: skill"]
+  }
+}
