@@ -1,0 +1,10 @@
+{
+  "note": "Facts about the upload of 2026-12-07, copied from the output of tools/upload-infinityfree.ps1 and from the Last-Modified headers of the live files. No credentials are stored here.",
+  "uploadedAt": "2026-12-07 03:16 (UTC+5)",
+  "uploadedAtUtc": "2026-12-06T22:16:10Z",
+  "host": "InfinityFree free hosting, free subdomain on site.je",
+  "method": "FTP with tools/upload-infinityfree.ps1; the owner typed the FTP password at the hidden prompt",
+  "result": "34 of 34 files uploaded, every transfer answered FTP 226",
+  "firstFileOnServer": "2026-12-06T22:15:50Z (404.html)",
+  "lastFileOnServer": "2026-12-06T22:16:10Z (sitemap.xml)"
+}

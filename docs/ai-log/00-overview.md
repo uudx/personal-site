@@ -9,15 +9,15 @@
 | Vibe-coding platform | Claude Code (Anthropic), used inside the Claude desktop app, "Code" tab |
 | Model | Claude Sonnet 5.5 (`claude-sonnet-5-5`) |
 | Working mode | One long **agentic session**: the student writes short messages, the assistant plans, edits files, runs commands, opens a real browser and reports back |
-| Session length | 2026-12-06 19:31 UTC to the time this file was generated (about 2 to 3 hours of wall-clock time; the session was continued three times after the context window filled up; the student sent the personal facts at 21:20 UTC, which is 02:20 on 2026-12-07 local time) |
-| Recorded tool calls | more than 440 unique tool calls, counted from the transcript by tool-use id when this file was last updated (Edit 107, Write 69, PowerShell 67, browser tools 66, Read 51, Bash 32, Grep 24, app tools 14, others 17) |
+| Session length | 2026-12-06 19:31 UTC to the time this file was generated (about 3 hours of wall-clock time; the session was continued five times after the context window filled up; the student sent the personal facts at 21:20 UTC, which is 02:20 on 2026-12-07 local time; the site was uploaded at 22:16 UTC, which is 03:16 local time) |
+| Recorded tool calls | more than 700 unique tool calls, counted from the transcript by tool-use id at 22:36 UTC, when this file was last updated: 720 in total (Edit 185, browser tools 101, Read 88, Bash 84, Write 80, PowerShell 70, Grep 55, app tools 28, others 29) |
 | Source of the quotations | the session transcript file kept by Claude Code (`.jsonl`). Every prompt and response below was copied from it, not written afterwards from memory |
 
 ### What an "exchange" is in this project
 
-The assignment asks for at least six prompt/response exchanges. In this session the student typed **only six messages**
-(E-01 to E-04, E-09 and E-10, copied word for word, including the spelling mistakes) and clicked two suggested answers (the branch name in E-01
-and "Пришлю факты" in E-09). The rest of the work is the assistant acting on its
+The assignment asks for at least six prompt/response exchanges. In this session the student typed **only eight messages**
+(E-01 to E-04, E-09, E-10 and the two typed ones of E-11, copied word for word, including the spelling mistakes) and clicked five suggested answers (the branch name in E-01,
+"Пришлю факты" in E-09, and "Давай InfinityFree", "Аккаунт создан" and "Пароль введён" in E-11). The rest of the work is the assistant acting on its
 own inside the same run, and a few of those actions are real prompt/response pairs of a different kind:
 
 * **E-05 and E-06** are the assistant's own debugging exchanges: the "prompt" is a tool call, the "response" is what the
@@ -27,6 +27,7 @@ own inside the same run, and a few of those actions are real prompt/response pai
 * **E-08** is a suggestion that was **rejected**: a tool call that was blocked by the permission system and was not repeated.
 * **E-09** is the student's message of 2026-12-07 with the personal facts and the request to launch through GitHub, and what the assistant did with it (including where it had to say "no" to a request because the assignment says otherwise).
 * **E-10** is the student's permission to create the GitHub repository and upload the code, the tool calls that did it, a push that was rejected at the first attempt, and the check that proved the result.
+* **E-11** is the launch on InfinityFree: three suggested answers and two typed messages of the student ("I can't get past the CAPTCHA", then the address and the login), the CAPTCHA that the assistant did not bypass, the FTP upload in which the student typed the password at a hidden prompt, and the checks of the live site, including a defect (DEF-14) that only a byte comparison could find.
 
 Nothing in this folder was invented to reach the number six. Where the "prompt" is not typed by the student, the file says so.
 The student is the author of the idea (one site, three languages, own facts), the assistant is the author of the code; see
@@ -46,6 +47,7 @@ section 4 and the student's declaration at the end.
 | E-08 | rejected suggestion | tool call | load axe-core from a CDN to audit accessibility | **rejected** by the permission system; replaced by an own audit |
 | E-09 | student prompt (next day) | student | personal facts for the site, and "let's launch through GitHub" | facts accepted and written in three languages; GitHub used for the repository only, hosting stays InfinityFree as the assignment requires |
 | E-10 | student prompt (sent mid-run) | student | "I have logged in, you can create and upload" | accepted: public repository created, code pushed and verified (commit hash compared on both sides); first push rejected, second accepted |
+| E-11 | student answers (2 typed, 3 clicked) | student | "let's do InfinityFree", the CAPTCHA, the address and the login, "password entered" | account created by the student (the CAPTCHA was **not** bypassed); 34 of 34 files uploaded by FTP and checked live over HTTPS; defects DEF-13 (tests) and DEF-14 (host re-encoded a JPEG) found and recorded |
 
 ## 3. Accepted, corrected and rejected suggestions (assignment T7)
 
@@ -65,6 +67,7 @@ section 4 and the student's declaration at the end.
 |---|---|---|
 | C-1 | The first inline snippet was written through the HTML-escaping template; quotes became `&#39;`, so its SHA-256 no longer matched the policy and the **browser refused to run it** (E-06). The mistake was found only by opening the page in a real browser. | The snippet is emitted unescaped with `raw()`, and test T-10 now requires the exact snippet text and hash. Console is clean in the real-browser check (BC-01). |
 | C-2 | The first fix for the byte-order-mark error (E-05) only made `JSON.parse` tolerant by stripping an *invisible literal character* inside the source file. Review finding R-09 pointed out that this is invisible to the next editor. | Replaced with the explicit class `/^\p{Cf}/u` and a comment; test helper updated. |
+| C-3 | The tests T-04 and T-10 had only ever run with an empty site address and failed (2 of 26) the moment the real address was set; and the first draft of the live-site check said "the server sends no redirect", which the check cannot know (E-11). | Tests made address-aware plus a new test T-23 for the "no address yet" build, both proved by a negative control (DEF-13); the check now says only what is known: `.htaccess` has no redirect rule, and the page script or the browser itself moves `http:` to `https:`. |
 
 ### Rejected (at least one required)
 
@@ -80,7 +83,7 @@ section 4 and the student's declaration at the end.
 | Architecture proposal, code, tests, documentation drafts, diagrams, screenshots, checks in Edge and Chrome | Supplying the true personal facts, photos and contact data; permission of every person shown |
 | Kazakh and Russian text drafts | Proofreading the Kazakh and Russian text (the assistant is not a native-level reviewer) |
 | Commit messages and commit structure; the steps of the GitHub upload (repository form, remote, push, verification: E-10) | Deciding what is published and signing in to GitHub personally (the assistant never handles the password); the student asked for the upload |
-| Instructions for deployment | Creating the InfinityFree account, uploading the files, launching |
+| Instructions for deployment; the FTP upload script (`tools/upload-infinityfree.ps1`) and the checks of the live site (E-11) | Creating the InfinityFree account and passing its CAPTCHA, choosing the subdomain, typing the FTP password at the hidden prompt (the assistant never saw or asked for it), deciding to launch |
 | Test design and automation | The usability test with another person and the screen-reader walkthrough (see chapter 6, PENDING) |
 | This evidence file | Reading it, correcting it and being able to explain every part of the code at the checkpoint and the demo |
 

@@ -7,6 +7,7 @@
 | Student | Amambay Nurzhan (the website shows the name as "Nurzhan Amambay") |
 | E-mail subject | Software Engineering - TSIS #01 - Amambay Nurzhan |
 | Public HTTPS URL (InfinityFree) | {{meta:siteUrl}} |
+| Uploaded to InfinityFree | {{meta:launch}}: {{meta:launchResult}} |
 | Source repository (GitHub) | {{meta:repoUrl}} |
 | Final commit | `{{meta:commit}}`{{meta:dirty}} |
 | Branch / tag | {{meta:branch}} / {{meta:tag}} (commits in history: {{meta:commits}}) |

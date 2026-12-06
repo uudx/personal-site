@@ -34,7 +34,7 @@ personal-site/
 | `npm run serve` | preview at http://localhost:4173 |
 | `npm test` | all automated tests (Node 20, no installation needed) |
 | `node tools/browser-check.mjs <url>` | real-browser checks in Edge or Chrome |
-| `node tools/check-deployed.mjs <https-url>` | HTTP checks of the published site |
+| `node tools/check-deployed.mjs <https-url> --browser --compare dist` | checks of the published site from inside a real browser (the host challenges plain HTTP clients), TLS certificate, and a byte-for-byte comparison with `dist/` |
 | `node tools/screenshots.mjs <url> <dir>` | evidence screenshots |
 | `node tools/make-diagrams.mjs` | regenerate diagrams and wireframes |
 | `node tools/build-docs.mjs` | rebuild the submission package |
@@ -49,7 +49,7 @@ Conventions: ES modules, no dependencies, two-space indentation, every user-visi
 | Unused code | an icon-usage review found two unused icons (`copy`, `check`) which were removed; a scan of all 109 CSS class names against templates, script and built pages found none unused |
 | Placeholder text | none left in the content files since the student supplied the facts (E-09); the release build still refuses any `TODO:` and, until the public address is known, an empty `siteUrl` |
 | Fabricated claims | none: no personal fact was generated (chapter 2) |
-| Exposed secrets | none: `git grep` over all 85 tracked files (private keys, cloud and VCS tokens, `password=`/`token=` assignments, URLs with credentials), run again on 2026-12-07 just before the repository was published, found 0 hits; `.gitignore` excludes `.env*`, keys and build output |
+| Exposed secrets | none: `git grep` over all tracked files (private keys, cloud and VCS tokens, `password=`/`token=` assignments, URLs with credentials) found 0 hits twice on 2026-12-07: over 85 files just before the repository was published, and over 109 files (`git grep --cached`) just before the final commit that holds the launch evidence. A search of the whole commit history for the hosting account number found nothing, and the FTP password was typed by the owner at a hidden prompt, so it never reached a file or a command line; `.gitignore` excludes `.env*`, keys and build output |
 | Unnecessary packages | none, because there are no packages |
 | Third-party requests | none (test `T-10`) |
 | Image | portrait re-encoded to 480 x 600, 30 KB, all metadata removed (`T-11`) |

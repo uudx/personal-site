@@ -36,18 +36,18 @@
     {
       "id": "D-01",
       "title": "tools/check-deployed.mjs against the public HTTPS URL",
-      "result": "PENDING",
-      "date": "",
-      "env": "after upload to InfinityFree",
-      "evidence": "docs/evidence/launch/deployed-check.md"
+      "result": "PASS",
+      "date": "2026-12-07",
+      "env": "Edge 158 (headless), fetch() from a page of https://nurzhanamambay.site.je, compared with dist/ (--browser --compare dist)",
+      "evidence": "docs/evidence/launch/deployed-check.md: 0 failures, 3 warnings (no HSTS header, 30-day cache for pages, host re-encoded the portrait JPEG: DEF-14)"
     },
     {
       "id": "D-02",
       "title": "tools/browser-check.mjs against the public HTTPS URL",
-      "result": "PENDING",
-      "date": "",
-      "env": "after upload to InfinityFree",
-      "evidence": "docs/evidence/launch/browser-check.md"
+      "result": "PASS",
+      "date": "2026-12-07",
+      "env": "Edge 158 (headless, DevTools protocol) against https://nurzhanamambay.site.je; Chrome was not run against the live site",
+      "evidence": "docs/evidence/launch/browser-check.md: 160 of 160 assertions passed (BC-01 105, BC-02 3, BC-03 42, BC-04 2, BC-05 6, BC-06 2)"
     },
     {
       "id": "D-03",
@@ -55,7 +55,7 @@
       "result": "PENDING",
       "date": "",
       "env": "",
-      "evidence": "screenshots in docs/evidence/launch/"
+      "evidence": "screenshots in docs/evidence/launch/ show emulated phone and tablet widths only; a real phone is still to be tested by the student"
     }
   ]
 }

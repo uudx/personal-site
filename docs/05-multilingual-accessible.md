@@ -29,7 +29,7 @@ Kazakh and Russian were written as natural interface text, not as word-for-word 
 
 ## 5.4 Language declaration and encoding
 
-Every page has `<html lang="kk|ru|en">`, `<meta charset="utf-8">` and the host is told `AddDefaultCharset UTF-8` in `.htaccess` (`T-04`). Kazakh-specific letters (Ә, Ғ, Қ, Ң, Ө, Ұ, Ү, Һ, І) are checked in the built files; the deployed-site tool (`D-01`) fetches every page and fails on a replacement character (U+FFFD) or on Kazakh pages without Kazakh letters. The check on the *deployed* site is pending until the upload.
+Every page has `<html lang="kk|ru|en">`, `<meta charset="utf-8">` and the host is told `AddDefaultCharset UTF-8` in `.htaccess` (`T-04`). Kazakh-specific letters (Ә, Ғ, Қ, Ң, Ө, Ұ, Ү, Һ, І) are checked in the built files; the deployed-site tool (`D-01`) fetches every page and fails on a replacement character (U+FFFD) or on Kazakh pages without Kazakh letters. On the *deployed* site (2026-12-07) `D-01` fetched all 21 pages from inside a real browser and found valid UTF-8, the right `lang`, unique titles and intact Kazakh letters everywhere (0 failures).
 
 ## 5.5 Review of translations
 

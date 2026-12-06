@@ -1,0 +1,182 @@
+{
+  "browser": "Edg/158.0.4370.61",
+  "base": "https://nurzhanamambay.site.je",
+  "shots": [
+    {
+      "file": "desktop-light-en-index.png",
+      "url": "https://nurzhanamambay.site.je/en/index.html",
+      "viewport": "1280px",
+      "scheme": "light",
+      "lang": "en",
+      "page": "index",
+      "note": "",
+      "bytes": 284463,
+      "taken": "2026-12-06T22:26:51.274Z"
+    },
+    {
+      "file": "desktop-light-ru-index.png",
+      "url": "https://nurzhanamambay.site.je/ru/index.html",
+      "viewport": "1280px",
+      "scheme": "light",
+      "lang": "ru",
+      "page": "index",
+      "note": "",
+      "bytes": 298690,
+      "taken": "2026-12-06T22:26:52.438Z"
+    },
+    {
+      "file": "desktop-light-kk-index.png",
+      "url": "https://nurzhanamambay.site.je/kk/index.html",
+      "viewport": "1280px",
+      "scheme": "light",
+      "lang": "kk",
+      "page": "index",
+      "note": "",
+      "bytes": 306397,
+      "taken": "2026-12-06T22:26:53.488Z"
+    },
+    {
+      "file": "desktop-dark-en-index.png",
+      "url": "https://nurzhanamambay.site.je/en/index.html",
+      "viewport": "1280px",
+      "scheme": "dark",
+      "lang": "en",
+      "page": "index",
+      "note": "",
+      "bytes": 225552,
+      "taken": "2026-12-06T22:26:54.300Z"
+    },
+    {
+      "file": "desktop-light-en-education.png",
+      "url": "https://nurzhanamambay.site.je/en/education.html",
+      "viewport": "1280px",
+      "scheme": "light",
+      "lang": "en",
+      "page": "education",
+      "note": "",
+      "bytes": 93423,
+      "taken": "2026-12-06T22:26:55.045Z"
+    },
+    {
+      "file": "desktop-light-en-learning.png",
+      "url": "https://nurzhanamambay.site.je/en/learning.html",
+      "viewport": "1280px",
+      "scheme": "light",
+      "lang": "en",
+      "page": "learning",
+      "note": "",
+      "bytes": 78869,
+      "taken": "2026-12-06T22:26:55.740Z"
+    },
+    {
+      "file": "desktop-light-en-projects.png",
+      "url": "https://nurzhanamambay.site.je/en/projects.html",
+      "viewport": "1280px",
+      "scheme": "light",
+      "lang": "en",
+      "page": "projects",
+      "note": "",
+      "bytes": 66690,
+      "taken": "2026-12-06T22:26:56.424Z"
+    },
+    {
+      "file": "desktop-light-kk-contact.png",
+      "url": "https://nurzhanamambay.site.je/kk/contact.html",
+      "viewport": "1280px",
+      "scheme": "light",
+      "lang": "kk",
+      "page": "contact",
+      "note": "",
+      "bytes": 189241,
+      "taken": "2026-12-06T22:26:57.239Z"
+    },
+    {
+      "file": "desktop-light-en-form-errors.png",
+      "url": "https://nurzhanamambay.site.je/en/contact.html",
+      "viewport": "1280px",
+      "scheme": "light",
+      "lang": "en",
+      "page": "contact",
+      "note": "form-errors",
+      "bytes": 56677,
+      "taken": "2026-12-06T22:26:58.260Z"
+    },
+    {
+      "file": "tablet-light-en-index.png",
+      "url": "https://nurzhanamambay.site.je/en/index.html",
+      "viewport": "768px",
+      "scheme": "light",
+      "lang": "en",
+      "page": "index",
+      "note": "",
+      "bytes": 279153,
+      "taken": "2026-12-06T22:26:59.024Z"
+    },
+    {
+      "file": "tablet-light-ru-education.png",
+      "url": "https://nurzhanamambay.site.je/ru/education.html",
+      "viewport": "768px",
+      "scheme": "light",
+      "lang": "ru",
+      "page": "education",
+      "note": "",
+      "bytes": 97615,
+      "taken": "2026-12-06T22:26:59.754Z"
+    },
+    {
+      "file": "mobile-light-kk-index.png",
+      "url": "https://nurzhanamambay.site.je/kk/index.html",
+      "viewport": "375px",
+      "scheme": "light",
+      "lang": "kk",
+      "page": "index",
+      "note": "",
+      "bytes": 163101,
+      "taken": "2026-12-06T22:27:00.436Z"
+    },
+    {
+      "file": "mobile-light-ru-index.png",
+      "url": "https://nurzhanamambay.site.je/ru/index.html",
+      "viewport": "375px",
+      "scheme": "light",
+      "lang": "ru",
+      "page": "index",
+      "note": "",
+      "bytes": 156729,
+      "taken": "2026-12-06T22:27:01.150Z"
+    },
+    {
+      "file": "mobile-light-en-index.png",
+      "url": "https://nurzhanamambay.site.je/en/index.html",
+      "viewport": "375px",
+      "scheme": "light",
+      "lang": "en",
+      "page": "index",
+      "note": "",
+      "bytes": 275436,
+      "taken": "2026-12-06T22:27:01.837Z"
+    },
+    {
+      "file": "mobile-light-kk-menu-open.png",
+      "url": "https://nurzhanamambay.site.je/kk/index.html",
+      "viewport": "375px",
+      "scheme": "light",
+      "lang": "kk",
+      "page": "index",
+      "note": "menu-open",
+      "bytes": 92945,
+      "taken": "2026-12-06T22:27:02.908Z"
+    },
+    {
+      "file": "mobile-dark-ru-contact.png",
+      "url": "https://nurzhanamambay.site.je/ru/contact.html",
+      "viewport": "375px",
+      "scheme": "dark",
+      "lang": "ru",
+      "page": "contact",
+      "note": "",
+      "bytes": 86093,
+      "taken": "2026-12-06T22:27:03.643Z"
+    }
+  ]
+}

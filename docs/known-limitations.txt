@@ -1,9 +1,12 @@
   - The site has no authentication and no private area on purpose (nothing private is published).
   - The contact form creates an e-mail draft in the visitor's own mail application; it needs a configured mail program and gives no delivery confirmation.
-  - Real-browser checks ran in Microsoft Edge and Google Chrome (both Chromium, version 158). Firefox and Safari were not available for testing.
-  - InfinityFree may show a JavaScript/cookie "browser check" page to automated clients; tools/check-deployed.mjs detects this and the checks must then be done in a normal browser.
-  - HTTPS availability on a free InfinityFree subdomain depends on the host's current certificate policy; the release build upgrades http to https with a script, and an optional redirect is prepared (commented) in .htaccess.
-  - Kazakh and Russian texts were written by the AI assistant and must be proofread by the owner before launch.
+  - Real-browser checks ran in Microsoft Edge and Google Chrome (both Chromium, version 158) on the local build, and in Edge 158 on the live site. Firefox and Safari were not available for testing; the live site was not opened on a real phone yet (D-03).
+  - InfinityFree answers plain HTTP clients with a JavaScript/cookie "browser check" page. The live-site check therefore runs inside a real browser (tools/check-deployed.mjs --browser); a plain client would only see the host's page.
+  - HTTPS works with the host's wildcard certificate (ZeroSSL, valid until 2027-02-02). The server does not redirect http:// to https:// (the optional rule in .htaccess is commented out on purpose: no official rule for this host, and a wrong one could take the site down); a real browser that opens http:// ends on https:// through the page script or its own upgrade. There is no HSTS header. A release build previewed on http://localhost bounces to https://localhost, so preview the dev build locally.
+  - The host sends pages and images with a 30-day cache lifetime. After an edit, a visitor who has seen the page before may need Ctrl+F5 to see the new version.
+  - The host re-encoded the uploaded portrait JPEG (30,574 bytes became 42,636, same 480 x 600 pixels, no EXIF; defect DEF-14). The other 32 files are byte-identical to the build.
+  - The host's own default files (index2.html and a text placeholder) are still in htdocs; they are harmless because index.html takes precedence and can be deleted in the file manager.
+  - Kazakh and Russian texts were written by the AI assistant and must be proofread by the owner before the submission.
   - Personal facts come from the owner's own message (2026-12-07); the AI assistant only polished and translated the wording, so the owner must check every statement. Two details were not specified and are phrased neutrally: the type of "bass" instrument and the level of the competitions. The English name of the major follows the KBTU website ("Computer System and Software"); the exact spelling of the school name should be confirmed by the owner.
   - The assignment requires InfinityFree hosting; the repository is published on GitHub, but GitHub Pages is not used for the submitted address.
   - No screen-reader walkthrough and no test with another person have been recorded yet (see report, chapter 6).

@@ -31,6 +31,7 @@ node --test tests/            # all tests must pass before a commit
 node tools/browser-check.mjs http://localhost:4173     # real browser (Edge/Chrome via DevTools protocol)
 node tools/build-docs.mjs     # submission/ PDFs (needs a clean git tree for a clean report)
 powershell -ExecutionPolicy Bypass -File tools/upload-infinityfree.ps1 -User if0_XXXXXXXX   # FTP upload of dist/; the OWNER types the password at the prompt
+node tools/check-deployed.mjs https://nurzhanamambay.site.je --browser --compare dist       # live-site check; --browser because InfinityFree challenges plain HTTP clients
 ```
 
 ## Workflow expected from an assistant
@@ -47,6 +48,9 @@ powershell -ExecutionPolicy Bypass -File tools/upload-infinityfree.ps1 -User if0
 * PowerShell 5.1 turns stderr of native commands into fake errors (git line-ending warnings give a non-zero exit although the command worked). Check the real result instead of the exit code.
 * Line endings are normalised by `.gitattributes` (`eol=lf`).
 * The local branch is `feat/personal-site`, the GitHub default branch is `main`. A bare `git push` refuses (different names), so push with `git push origin feat/personal-site:main`. The first push of 2026-12-07 was rejected once by the credential manager and accepted on the second try (incident E-10); if it keeps failing, the owner runs the push in their own terminal. Never paste a token into the chat or into a file.
+* InfinityFree answers plain HTTP clients (curl, Node `fetch`) with its own "browser check" page instead of the site, and `curl` without a User-Agent can even fail with a TLS "server closed abruptly" error. That is the host's anti-bot layer, not a broken site: check the live site from inside a real browser (`--browser`). Never write code that solves or forges that check.
+* The host re-encodes uploaded JPEG files (DEF-14: `portrait.jpg` grows from 30,574 to 42,636 bytes), so a byte comparison of images can differ although the upload was exact; code and text must still be byte-identical.
+* The release build upgrades `http:` to `https:` with a script on every page, so a **release** build previewed on `http://localhost` bounces to `https://localhost`. Preview a dev build (`node build.mjs`), and keep the release build for the upload.
 * Escape sequences like `﻿` typed through some editors are silently turned into the literal character; use `\p{Cf}` or a named constant.
 
 ## Style

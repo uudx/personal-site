@@ -57,6 +57,9 @@ for (const [key, file] of [['edge', 'browser-check-edge.json'], ['chrome', 'brow
   if (data) browserRuns[key] = data;
 }
 
+// Facts about the upload (written from the real upload output); the launch date in the package comes from here, not from a template.
+const deployment = readJson(path.join(DOCS, 'evidence', 'launch', 'deployment.json'), null);
+
 function resolveResult(arg) {
   const [id, where] = arg.split('@');
   if (where) {
@@ -80,6 +83,7 @@ const repoUrl = /^https:\/\/github\.com\/[\w.-]+\/[\w.-]+$/.test(origin) ? origi
 const openItems = [];
 if (probe.todos.length) openItems.push(`${probe.todos.length} placeholder (TODO) texts in the content files: personal facts still to be filled in by the owner`);
 if (!/^https:\/\//.test(cfg.siteUrl || '')) openItems.push('site not deployed yet: no public HTTPS URL in site.config.json');
+if (/^https:\/\//.test(cfg.siteUrl || '') && !deployment) openItems.push('upload not recorded: docs/evidence/launch/deployment.json is missing');
 if (!repoUrl) openItems.push('source code not published yet: no GitHub "origin" remote in the repository');
 for (const m of manual.filter((x) => x.result === 'PENDING')) openItems.push(`${m.id} ${m.title}: pending`);
 if (dirty) openItems.push('uncommitted changes in the repository: commit before generating the final package');
@@ -102,6 +106,8 @@ const meta = {
   dateTime: `${localDate} ${two(now.getHours())}:${two(now.getMinutes())} (${zone})`,
   siteUrl: /^https:\/\//.test(cfg.siteUrl || '') ? cfg.siteUrl : 'NOT DEPLOYED YET',
   repoUrl: repoUrl || 'NOT PUBLISHED YET',
+  launch: deployment ? deployment.uploadedAt : 'NOT UPLOADED YET',
+  launchResult: deployment ? deployment.result : 'not uploaded yet',
   testsTotal: String(tests.length),
   testsPassed: String(passed),
   node: process.version,
@@ -233,7 +239,7 @@ Public HTTPS URL : ${meta.siteUrl}
 Final commit     : ${meta.commit}${meta.dirty}
 Branch / tag     : ${meta.branch} / ${meta.tag}
 Repository link  : ${repoUrl || '(not published yet; the committed source is in 02_Source.zip)'}
-Launch date      : (fill in after upload to InfinityFree)
+Launch date      : ${meta.launch}${deployment ? ` - ${meta.launchResult}` : ''}
 Login            : none. The site has no authentication and no private area, so there are no test credentials.
 Vibe-coding tool : Claude Code (Anthropic) with model Claude Sonnet 5.5 (claude-sonnet-5-5), used through the Claude desktop app
 Languages        : Kazakh (kk), Russian (ru), English (en); UTF-8; pre-rendered pages /kk/ /ru/ /en/

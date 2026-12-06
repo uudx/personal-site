@@ -143,7 +143,7 @@ Format: **Given / When / Then**. Each criterion has a stable ID and is traced to
 | BL-08 | Security hardening (CSP, escaping, headers) | Must | NFR-05 | 2 | done |
 | BL-09 | Agentic code review and corrections | Must | NFR-07 | 2 | done |
 | BL-10 | Owner fills in the real personal facts and proofreads kk/ru | Must | RK-01, RK-04 | 3 | **open** |
-| BL-11 | Deploy to InfinityFree, test the public URL | Must | NFR-05, AC-23 | 3 | **open** |
+| BL-11 | Deploy to InfinityFree, test the public URL | Must | NFR-05, AC-23 | 3 | done 2026-12-07 (D-01, D-02); the real-phone test D-03 is still open |
 | BL-12 | Manual test with at least one other person | Must | AC-25 | 3 | **open** |
 | BL-13 | Reflection (400-600 words) after launch | Must | Task 8 | 3 | draft written, owner to confirm |
 | BL-14 | Screen-reader walkthrough (NVDA or VoiceOver) | Should | NFR-03 | 3 | **open** |
@@ -156,7 +156,7 @@ Format: **Given / When / Then**. Each criterion has a stable ID and is traced to
 |---|---|---|
 | 1 Walking skeleton | A buildable trilingual site | scaffold and licence; generator with escaped templates and release gate; content files kk/ru/en; portrait |
 | 2 Experience and hardening | A site that is pleasant, accessible, secure and tested | responsive stylesheet and script; automated tests T-01..T-17; browser verification and defect fixes DEF-01..DEF-05; agentic review fixes R-01..R-10; tests T-18..T-22; browser-check, screenshot and deployed-site tools; documentation |
-| 3 Launch | A public, verified site | owner content, public address in `siteUrl` (tests made address-aware, T-23), upload, deployed checks, peer test, reflection (open) |
+| 3 Launch | A public, verified site | owner content, public address in `siteUrl` (tests made address-aware, T-23), FTP upload, deployed checks D-01 and D-02 on the live site; still open: real-phone test, peer test, reflection |
 
 Teacher checkpoints are real meetings and cannot be filled in by the tool. This table must be completed by the student after each checkpoint; the left side shows what was prepared for it.
 

@@ -4,7 +4,7 @@ Original, accessible and responsive personal website made for **TSIS #01 - Softw
 ("Vibe-Coded Personal Website"). It was written with an AI coding assistant
 (**Claude Code, model Claude Sonnet 5.5**) under the student's direction; the process is documented in the report and in the AI evidence.
 
-* **Live site:** see `site.config.json` (`siteUrl`) and `04_Demo.txt` - the public HTTPS address is filled in after deployment.
+* **Live site:** <https://nurzhanamambay.site.je> (InfinityFree free hosting, HTTPS; uploaded on 2026-12-07). Source: <https://github.com/uudx/personal-site>.
 * **Languages:** Kazakh (default), Russian, English. Separate pre-rendered pages: `/kk/`, `/ru/`, `/en/`; the root page is a language chooser.
 * **Pages:** Home, Education, Learning, Beyond studies, Projects, Plans, Contact; a language-aware 404 page.
 * **No frameworks, no build-time packages, no tracking, no cookies, no remote fonts or scripts.** Node.js 20+ is the only requirement.
@@ -23,7 +23,7 @@ The same through npm: `npm run build`, `npm run serve`, `npm test`, `npm run che
 
 1. The personal facts were filled in on 2026-12-07 from the owner's own message (no `TODO:` is left). Any later change goes into `src/content/kk.json`, `ru.json`, `en.json`, which must keep the same structure. The Kazakh and Russian text still has to be proofread by the owner.
 2. The public contact mailbox and the GitHub profile link are in `site.config.json` (`contact`).
-3. Put the public HTTPS address (InfinityFree free subdomain) into `siteUrl` once the site is online.
+3. The public HTTPS address (InfinityFree free subdomain) is in `siteUrl` (`https://nurzhanamambay.site.je`). Without it the release build refuses to finish.
 4. Run `node build.mjs --release`. The **release build refuses to finish** while a placeholder is left, a link is not `https://`, the contact is missing or the photo file does not exist.
 5. Upload the **contents** of `dist/` (not the folder itself) to the `htdocs` folder of the hosting account: with FileZilla, or with `powershell -ExecutionPolicy Bypass -File tools/upload-infinityfree.ps1 -User if0_XXXXXXXX` (asks for the FTP password at a hidden prompt; see `docs/08-deployment-launch.md`).
 
@@ -58,7 +58,7 @@ and there is a print stylesheet.
 | Automated tests (structure, i18n parity, accessibility rules, security headers, privacy, size budget, release gate, server safety) | `node --test tests/` | Node 20 |
 | Real-browser check in Edge or Chrome: 105 page/width/language combinations, menu, language switching, skip link, form, colour schemes, console clean | `node tools/browser-check.mjs http://localhost:4173` | a local Edge/Chrome (`BROWSER_PATH` can point to another) |
 | Evidence screenshots | `node tools/screenshots.mjs http://localhost:4173 docs/evidence/dev` | same |
-| Check of the deployed site (HTTPS, redirects, 21 pages, headers, links, 404) | `node tools/check-deployed.mjs https://your-address --out docs/evidence/launch/deployed-check.md` | internet |
+| Check of the deployed site (HTTPS and certificate, 21 pages, headers, links, 404, byte-for-byte comparison with `dist/`) | `node tools/check-deployed.mjs https://your-address --browser --compare dist --out docs/evidence/launch/deployed-check.md` (`--browser` because InfinityFree challenges plain HTTP clients) | internet and a local Edge/Chrome |
 | Submission documents | `node tools/build-docs.mjs` | same browser; writes `submission/` |
 
 ## Known limitations
