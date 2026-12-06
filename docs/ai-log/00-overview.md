@@ -79,7 +79,7 @@ section 4 and the student's declaration at the end.
 |---|---|
 | Architecture proposal, code, tests, documentation drafts, diagrams, screenshots, checks in Edge and Chrome | Supplying the true personal facts, photos and contact data; permission of every person shown |
 | Kazakh and Russian text drafts | Proofreading the Kazakh and Russian text (the assistant is not a native-level reviewer) |
-| Commit messages and commit structure | Deciding what is pushed to GitHub, and pushing it |
+| Commit messages and commit structure; the steps of the GitHub upload (repository form, remote, push, verification: E-10) | Deciding what is published and signing in to GitHub personally (the assistant never handles the password); the student asked for the upload |
 | Instructions for deployment | Creating the InfinityFree account, uploading the files, launching |
 | Test design and automation | The usability test with another person and the screen-reader walkthrough (see chapter 6, PENDING) |
 | This evidence file | Reading it, correcting it and being able to explain every part of the code at the checkpoint and the demo |

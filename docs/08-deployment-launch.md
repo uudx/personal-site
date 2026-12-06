@@ -63,7 +63,7 @@ After these runs the tokens `{{result:D-01}}`, `{{result:D-02}}` and `{{result:D
 | Release tag and commit | `git tag`, `04_Demo.txt` | {{meta:tag}} / `{{meta:commitShort}}` |
 
 Backup (Task 6): the repository (with `git archive` as `02_Source.zip`) is the backup of the source; `dist/` can always be rebuilt from it in a few seconds.
-A second copy should be kept on a different medium (GitHub repository chosen by the student, or a USB drive).
+The second copy is the public GitHub repository <https://github.com/uudx/personal-site> (uploaded on 2026-12-07, E-10); a USB drive is a third, optional copy.
 
 ## 8.6 Reflection (draft for the student to read, correct and sign)
 

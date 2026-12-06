@@ -94,6 +94,7 @@ Raw output: `docs/evidence/dev/browser-check-edge.md`, `browser-check-chrome.md`
 | DEF-09 | Evidence screenshots in "light" were dark and mobile shots were cropped | looking at the first screenshots | headless Edge ignored the colour-scheme flag and enforces a minimum window width | screenshots now use DevTools device emulation (true 375 px, forced scheme) |
 | DEF-10 | The achievement label wrapped onto two lines on desktop ("Grades 9-11", "9-11 сыныптар") | looking at the full-page screenshots of the Beyond page with the real content (2026-12-07) | the label column was a fixed 7 rem, sized for four-digit years | column widened to 10 rem and the label set to `white-space: nowrap`; checked again in en, ru and kk, and `BC-01` re-run |
 | DEF-11 | The university was abbreviated "КБТУ" / "ҚБТУ" in the footer and metadata but "KBTU" in the content | reading the real-content pages in all three languages | interface texts had been written before the facts were known | footer and page descriptions use "KBTU" in all three languages (the assignment asks for consistent terminology) |
+| DEF-12 | The generated report and `04_Demo.txt` printed the date 2026-12-06, but on the student's computer it was already 2026-12-07 (after the deadline) | reading the package after the first full build with the real content | the generator used `toISOString()`, which is UTC, and the student's time zone is UTC+5 | dates are now written in local time together with the time zone (cover page: date, time and "UTC+5"); the exchange log keeps its UTC timestamps, always labelled "UTC" |
 
 The agentic code-review findings R-01..R-10 are listed in chapter 7.
 
@@ -113,7 +114,7 @@ The agentic code-review findings R-01..R-10 are listed in chapter 7.
 | Authentication | none, by design. Threat model below | done |
 | Policy and headers | CSP in a `<meta>` and as a header; `X-Content-Type-Options`, `X-Frame-Options: DENY`, `Referrer-Policy`, `Permissions-Policy` in `.htaccess` inside `<IfModule>` so an unsupported directive cannot break the site | done (header delivery to be confirmed by `D-01`) |
 | Graceful failure | custom multilingual 404; the whole site works without JavaScript; blocked `localStorage` is caught; clipboard failure falls back to selecting the text; the `.htaccess` file is conservative and has a documented "delete it if the host answers 500" fallback; the build fails loudly with explanations instead of publishing something half-finished | done |
-| Backup of source files | full history in git ({{meta:commits}} commits), `02_Source.zip` made by `git archive`, and a remote copy once the student pushes to GitHub; the uploaded `dist/` can always be regenerated | **push to GitHub pending** |
+| Backup of source files | full history in git ({{meta:commits}} commits), `02_Source.zip` made by `git archive`, and a remote copy on GitHub (<https://github.com/uudx/personal-site>, same commit hash as the local branch, checked with `git ls-remote`); the uploaded `dist/` can always be regenerated | done on 2026-12-07 |
 
 **Threat model (no authentication).** Assets: the student's identity and reputation, visitors' browsers, the student's hosting, e-mail and GitHub accounts. There is no login, so there is no session or credential store to attack on the site itself.
 

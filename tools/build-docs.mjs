@@ -84,13 +84,22 @@ if (!repoUrl) openItems.push('source code not published yet: no GitHub "origin" 
 for (const m of manual.filter((x) => x.result === 'PENDING')) openItems.push(`${m.id} ${m.title}: pending`);
 if (dirty) openItems.push('uncommitted changes in the repository: commit before generating the final package');
 
+// Dates are written in the owner's LOCAL time with the time zone: a UTC date can differ from the local one after
+// midnight, and a deadline is judged by the local clock (an earlier version printed the UTC date and looked a day early).
+const now = new Date();
+const two = (n) => String(n).padStart(2, '0');
+const localDate = `${now.getFullYear()}-${two(now.getMonth() + 1)}-${two(now.getDate())}`;
+const offsetMin = -now.getTimezoneOffset();
+const zone = `UTC${offsetMin < 0 ? '-' : '+'}${Math.floor(Math.abs(offsetMin) / 60)}${Math.abs(offsetMin) % 60 ? `:${two(Math.abs(offsetMin) % 60)}` : ''}`;
+
 const meta = {
   commit,
   commitShort: commit.slice(0, 7),
   branch: git('rev-parse', '--abbrev-ref', 'HEAD'),
   tag: git('describe', '--tags', '--exact-match') || '(none yet)',
   dirty: dirty ? ' (+ uncommitted changes)' : '',
-  date: new Date().toISOString().slice(0, 10),
+  date: localDate,
+  dateTime: `${localDate} ${two(now.getHours())}:${two(now.getMinutes())} (${zone})`,
   siteUrl: /^https:\/\//.test(cfg.siteUrl || '') ? cfg.siteUrl : 'NOT DEPLOYED YET',
   repoUrl: repoUrl || 'NOT PUBLISHED YET',
   testsTotal: String(tests.length),

@@ -13,7 +13,7 @@
 | Vibe-coding platform | Claude Code (Anthropic), model Claude Sonnet 5.5 (`claude-sonnet-5-5`), Claude desktop app with its built-in browser pane |
 | Languages | Kazakh (kk), Russian (ru), English (en) |
 | Automated tests | {{meta:testsPassed}} of {{meta:testsTotal}} passed in the run that produced this report ({{meta:date}}, Node {{meta:node}}) |
-| Report generated | {{meta:date}} by `node tools/build-docs.mjs` |
+| Report generated | {{meta:dateTime}} (local time of the student's computer) by `node tools/build-docs.mjs` |
 
 ## Package contents
 
