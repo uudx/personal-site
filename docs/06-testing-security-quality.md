@@ -13,7 +13,7 @@ Four layers, cheapest first. All results below are produced by running the check
 
 | AC | Requirement | Test(s) | Result |
 |---|---|---|---|
-| AC-01 | FR-08, FR-11 | T-17, T-04, BC-01 (Edge, Chrome) | {{all:T-17,T-04,BC-01@edge,BC-01@chrome}} |
+| AC-01 | FR-08, FR-11 | T-17, T-04, T-23, BC-01 (Edge, Chrome) | {{all:T-17,T-04,T-23,BC-01@edge,BC-01@chrome}} |
 | AC-02 | FR-08 | T-05, BC-03 (Edge, Chrome) | {{all:T-05,BC-03@edge,BC-03@chrome}} |
 | AC-03 | FR-08 | T-17, T-05 | {{all:T-17,T-05}} |
 | AC-04 | FR-09, NFR-02 | T-06 | {{all:T-06}} |
@@ -95,6 +95,7 @@ Raw output: `docs/evidence/dev/browser-check-edge.md`, `browser-check-chrome.md`
 | DEF-10 | The achievement label wrapped onto two lines on desktop ("Grades 9-11", "9-11 сыныптар") | looking at the full-page screenshots of the Beyond page with the real content (2026-12-07) | the label column was a fixed 7 rem, sized for four-digit years | column widened to 10 rem and the label set to `white-space: nowrap`; checked again in en, ru and kk, and `BC-01` re-run |
 | DEF-11 | The university was abbreviated "КБТУ" / "ҚБТУ" in the footer and metadata but "KBTU" in the content | reading the real-content pages in all three languages | interface texts had been written before the facts were known | footer and page descriptions use "KBTU" in all three languages (the assignment asks for consistent terminology) |
 | DEF-12 | The generated report and `04_Demo.txt` printed the date 2026-12-06, but on the student's computer it was already 2026-12-07 (after the deadline) | reading the package after the first full build with the real content | the generator used `toISOString()`, which is UTC, and the student's time zone is UTC+5 | dates are now written in local time together with the time zone (cover page: date, time and "UTC+5"); the exchange log keeps its UTC timestamps, always labelled "UTC" |
+| DEF-13 | Right after the public address was put into `siteUrl`, two tests failed: T-04 (four `hreflang` alternates instead of three) and T-10 (the canonical link was reported as a "third-party resource") | `node --test tests/` after setting `siteUrl` to the InfinityFree address (2026-12-07) | both tests had only been run while `siteUrl` was empty, where a page has no `x-default`, no canonical link and no absolute URL; the pages were right, the tests were not | T-04 now expects the exact set of alternates (languages plus `x-default`) and that every alternate and the canonical link is on the site's own address; T-10 allows an absolute URL only in canonical/alternate metadata on that address; new test T-23 keeps the "no address yet" build covered. Negative control: a canonical link on a foreign host fails T-04 and T-10, a missing `x-default` fails T-04 |
 
 The agentic code-review findings R-01..R-10 are listed in chapter 7.
 

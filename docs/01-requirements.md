@@ -56,7 +56,7 @@ The product is an original, trilingual (Kazakh, Russian, English), responsive an
 | FR-08 | Every page has a language switch that leads to the same page in the other two languages; the root page is a language chooser that works without JavaScript | T-05, T-17, BC-03 |
 | FR-09 | All pages share the same seven navigation links and mark the current page | T-06, BC-02 |
 | FR-10 | The contact form validates input client-side with localized messages and produces an e-mail draft; it never posts to a server | T-14, BC-05 |
-| FR-11 | Every page declares its language and UTF-8 and has a unique title, description and `hreflang` alternates | T-04 |
+| FR-11 | Every page declares its language and UTF-8 and has a unique title, description and `hreflang` alternates | T-04, T-23 |
 | FR-12 | Unknown URLs show a multilingual 404 page; the preview server and the host behave alike | T-17, T-18 |
 | FR-13 | Motion is an enhancement only and is disabled when the visitor asks for reduced motion | T-13 |
 
@@ -156,7 +156,7 @@ Format: **Given / When / Then**. Each criterion has a stable ID and is traced to
 |---|---|---|
 | 1 Walking skeleton | A buildable trilingual site | scaffold and licence; generator with escaped templates and release gate; content files kk/ru/en; portrait |
 | 2 Experience and hardening | A site that is pleasant, accessible, secure and tested | responsive stylesheet and script; automated tests T-01..T-17; browser verification and defect fixes DEF-01..DEF-05; agentic review fixes R-01..R-10; tests T-18..T-22; browser-check, screenshot and deployed-site tools; documentation |
-| 3 Launch | A public, verified site | owner content, upload, deployed checks, peer test, reflection (open) |
+| 3 Launch | A public, verified site | owner content, public address in `siteUrl` (tests made address-aware, T-23), upload, deployed checks, peer test, reflection (open) |
 
 Teacher checkpoints are real meetings and cannot be filled in by the tool. This table must be completed by the student after each checkpoint; the left side shows what was prepared for it.
 

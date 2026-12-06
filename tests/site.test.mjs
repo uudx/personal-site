@@ -2,15 +2,16 @@
 // acceptance criteria (AC-xx), requirements (FR/NFR) and results.
 import { test, before, after } from 'node:test';
 import assert from 'node:assert/strict';
+import os from 'node:os';
 import path from 'node:path';
 import zlib from 'node:zlib';
-import { readFile } from 'node:fs/promises';
+import { readFile, mkdtemp, mkdir, copyFile, writeFile, rm } from 'node:fs/promises';
 import {
   ROOT, buildToTemp, listFiles, readText, readJson, findTags, parseAttrs, stripTags, block,
   contrast, cssTokens, stripAtBlocks,
 } from './helpers.mjs';
 import { html, esc, fill } from '../src/templates/html.mjs';
-import { releaseProblems, checkParity, contentProblems } from '../build.mjs';
+import { build, releaseProblems, checkParity, contentProblems } from '../build.mjs';
 import { JS_SNIPPET, SNIPPET_HASH } from '../src/templates/layout.mjs';
 
 let site; // { out, files, pages: [{lang,id,file,html}], cfg, T }
@@ -84,6 +85,7 @@ test('T-03 language files have identical structure; Kazakh and Russian UI string
 });
 
 test('T-04 every page declares language, UTF-8, unique title, description and hreflang alternates (FR-11)', () => {
+  const publicUrl = (site.cfg.siteUrl || '').replace(/\/+$/, '');
   const titles = new Set();
   for (const p of site.pages) {
     assert.match(p.html, new RegExp(`<html lang="${p.lang}">`), `${p.file}: html lang`);
@@ -95,7 +97,14 @@ test('T-04 every page declares language, UTF-8, unique title, description and hr
     const description = findTags(p.html, 'meta').find((m) => m.attrs.name === 'description');
     assert.ok(description && description.attrs.content.length > 20, `${p.file}: description`);
     const alternates = findTags(p.html, 'link').filter((l) => l.attrs.rel === 'alternate');
-    assert.equal(alternates.length, site.cfg.languages.length, `${p.file}: hreflang alternates`);
+    // With a public address every language is listed plus "x-default" (the language chooser); without one only the languages.
+    const expected = [...site.cfg.languages.map((l) => l.code), ...(publicUrl ? ['x-default'] : [])];
+    assert.deepEqual(alternates.map((l) => l.attrs.hreflang), expected, `${p.file}: hreflang alternates`);
+    if (publicUrl) {
+      for (const l of alternates) assert.ok(l.attrs.href.startsWith(`${publicUrl}/`), `${p.file}: alternate ${l.attrs.hreflang} is not on the public address`);
+      const canonical = findTags(p.html, 'link').filter((l) => l.attrs.rel === 'canonical').map((l) => l.attrs.href);
+      assert.deepEqual(canonical, [`${publicUrl}/${p.lang}/${site.fileFor(p.id)}`], `${p.file}: canonical`);
+    }
   }
 });
 
@@ -213,8 +222,13 @@ test('T-10 security: CSP on every page, only the hashed inline script, no inline
     assert.doesNotMatch(htmlText, /\sstyle="/, `${file}: inline style attribute`);
     assert.doesNotMatch(htmlText, /\son[a-z]+="/i, `${file}: inline event handler`);
     assert.doesNotMatch(htmlText, /javascript:/i, `${file}: javascript: URL`);
+    // canonical/alternate links are metadata that the browser never fetches, so they may name the site's own public address;
+    // everything else that loads something must stay relative, and nothing may point to another host.
+    const ownAddress = (site.cfg.siteUrl || '').replace(/\/+$/, '');
     for (const t of [...findTags(htmlText, 'link'), ...findTags(htmlText, 'script'), ...findTags(htmlText, 'img')]) {
-      assert.ok(!/^(https?:)?\/\//.test(t.attrs.href ?? t.attrs.src ?? ''), `${file}: third-party resource`);
+      const url = t.attrs.href ?? t.attrs.src ?? '';
+      const ownMetadata = ownAddress && ['canonical', 'alternate'].includes(t.attrs.rel) && (url === ownAddress || url.startsWith(`${ownAddress}/`));
+      assert.ok(!/^(https?:)?\/\//.test(url) || ownMetadata, `${file}: third-party resource`);
     }
     for (const a of findTags(htmlText, 'a').filter((x) => /^https?:/.test(x.attrs.href ?? ''))) {
       assert.equal(a.attrs.rel, 'noopener noreferrer', `${file}: external link without rel`);
@@ -339,4 +353,35 @@ test('T-17 root language chooser and multilingual 404 page work without JavaScri
     assert.match(missing, new RegExp(`lang="${code}"`));
   }
   assert.match(missing, /href="\/assets\/css\/styles\.css"/, '404 must use root-absolute asset URLs');
+});
+
+test('T-23 without a public address the pages carry relative hreflang links and no canonical, og:url, x-default or sitemap (FR-11)', async () => {
+  // The other tests build the real configuration, which now has the public address. Working without an address is still the
+  // documented quick start, so that mode is built from a copy of the sources with siteUrl emptied (the real files stay untouched).
+  const root = await mkdtemp(path.join(os.tmpdir(), 'site-no-address-'));
+  try {
+    for (const rel of await listFiles(path.join(ROOT, 'src'))) {
+      await mkdir(path.dirname(path.join(root, 'src', rel)), { recursive: true });
+      await copyFile(path.join(ROOT, 'src', rel), path.join(root, 'src', rel));
+    }
+    await writeFile(path.join(root, 'site.config.json'), JSON.stringify({ ...site.cfg, siteUrl: '' }), 'utf8');
+    const out = path.join(root, 'out');
+    const built = await build({ root, out });
+    assert.ok(!built.files.includes('sitemap.xml'), 'no sitemap without a public address');
+    assert.doesNotMatch(await readText(path.join(out, 'robots.txt')), /Sitemap:/);
+    for (const { code } of site.cfg.languages) {
+      for (const id of site.cfg.pages) {
+        const file = `${code}/${site.fileFor(id)}`;
+        const htmlText = await readText(path.join(out, file));
+        const links = findTags(htmlText, 'link');
+        const alternates = links.filter((l) => l.attrs.rel === 'alternate');
+        assert.deepEqual(alternates.map((l) => l.attrs.hreflang), site.cfg.languages.map((l) => l.code), `${file}: hreflang codes`);
+        for (const l of alternates) assert.ok(l.attrs.href.startsWith('../'), `${file}: alternate ${l.attrs.hreflang} should be relative`);
+        assert.equal(links.filter((l) => l.attrs.rel === 'canonical').length, 0, `${file}: canonical without an address`);
+        assert.doesNotMatch(htmlText, /property="og:url"/, `${file}: og:url without an address`);
+      }
+    }
+  } finally {
+    await rm(root, { recursive: true, force: true });
+  }
 });

@@ -14,7 +14,7 @@ Original, accessible and responsive personal website made for **TSIS #01 - Softw
 ```powershell
 node build.mjs            # development build into dist/ (TODO placeholders are allowed)
 node tools/serve.mjs      # preview at http://localhost:4173/
-node --test tests/        # automated tests (26 test cases)
+node --test tests/        # automated tests (27 test cases)
 ```
 
 The same through npm: `npm run build`, `npm run serve`, `npm test`, `npm run check` (build + tests).
@@ -37,7 +37,7 @@ src/templates/             html.mjs (escaping tagged template), layout.mjs, page
 src/assets/                css/styles.css, js/main.js (progressive enhancement), img/
 src/static/.htaccess       headers and error page for Apache (InfinityFree)
 tools/                     serve.mjs, screenshots.mjs, browser-check.mjs, check-deployed.mjs, build-docs.mjs, make-diagrams.mjs, upload-infinityfree.ps1
-tests/                     node:test suites (T-01 .. T-22)
+tests/                     node:test suites (T-01 .. T-23)
 docs/                      report chapters, diagram sources (.mmd/.svg), evidence, AI log
 AGENTS.md                  rules for AI coding assistants working on this repository
 ```
