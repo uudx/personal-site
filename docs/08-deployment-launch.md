@@ -5,7 +5,7 @@
 {{status}}
 
 > The site has **not** been deployed by the assistant. Creating a hosting account needs the student's own e-mail, password and
-> verification code, and the assignment forbids buying hosting or a domain. Everything that can be prepared and tested before
+> verification code (and the host's login page shows a Cloudflare CAPTCHA, which must be solved by a person), and the assignment forbids buying hosting or a domain. Everything that can be prepared and tested before
 > the upload has been done; the steps that remain are listed below in the order in which they are done.
 
 ## 8.2 Why InfinityFree and what that means for the design
@@ -30,7 +30,7 @@ The repository is public: <https://github.com/uudx/personal-site> (default branc
 | 3 | Open the client area and look at the SSL/HTTPS section for the subdomain | free subdomains normally get a certificate; the exact current policy of the host must be read in the client area (not verified by the assistant) |
 | 4 | Put the address in `site.config.json` as `siteUrl` (`https://...`) | the release build refuses anything that is not https |
 | 5 | `node build.mjs --release` | must finish with no problems; the release gate is test T-19 |
-| 6 | Upload the **contents** of `dist/` into `htdocs/` with FTP (FileZilla) using the FTP data from the client area | the online file manager is slower and often fails on many files; make sure `.htaccess` and `404.html` are uploaded; delete the default `index2.html` that the host creates |
+| 6 | Upload the **contents** of `dist/` into `htdocs/` with FTP, using the FTP data from the client area: either `powershell -ExecutionPolicy Bypass -File tools/upload-infinityfree.ps1 -User if0_XXXXXXXX` (the password is typed at a hidden prompt, never stored) or FileZilla | the script refuses a build that has no public address, uploads `.htaccess` last and lists the server folder at the end; it was tested against a local mock FTP server (33 files, byte-identical, wrong password and re-upload checked) but not against the real host before the first real run. The online file manager is slower and often fails on many files. Make sure `.htaccess` and `404.html` are uploaded; delete the default `index2.html` that the host creates |
 | 7 | Open `https://<address>/` in a normal browser | InfinityFree may show a short "browser check" page once; that is the host's anti-bot cookie, it is not part of the site |
 | 8 | Optional: enable the HTTPS redirect in `.htaccess` (commented block) only after step 7 works over https | a wrong redirect rule can cause a loop |
 | 9 | Run the checks below and keep the output as launch evidence | |

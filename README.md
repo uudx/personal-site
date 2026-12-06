@@ -25,7 +25,7 @@ The same through npm: `npm run build`, `npm run serve`, `npm test`, `npm run che
 2. The public contact mailbox and the GitHub profile link are in `site.config.json` (`contact`).
 3. Put the public HTTPS address (InfinityFree free subdomain) into `siteUrl` once the site is online.
 4. Run `node build.mjs --release`. The **release build refuses to finish** while a placeholder is left, a link is not `https://`, the contact is missing or the photo file does not exist.
-5. Upload the **contents** of `dist/` (not the folder itself) to the `htdocs` folder of the hosting account (see `docs/08-deployment-launch.md`).
+5. Upload the **contents** of `dist/` (not the folder itself) to the `htdocs` folder of the hosting account: with FileZilla, or with `powershell -ExecutionPolicy Bypass -File tools/upload-infinityfree.ps1 -User if0_XXXXXXXX` (asks for the FTP password at a hidden prompt; see `docs/08-deployment-launch.md`).
 
 ## Project layout
 
@@ -36,7 +36,7 @@ src/content/{kk,ru,en}.json  all visible text (one file per language, identical 
 src/templates/             html.mjs (escaping tagged template), layout.mjs, pages.mjs, icons.mjs
 src/assets/                css/styles.css, js/main.js (progressive enhancement), img/
 src/static/.htaccess       headers and error page for Apache (InfinityFree)
-tools/                     serve.mjs, screenshots.mjs, browser-check.mjs, check-deployed.mjs, build-docs.mjs, make-diagrams.mjs
+tools/                     serve.mjs, screenshots.mjs, browser-check.mjs, check-deployed.mjs, build-docs.mjs, make-diagrams.mjs, upload-infinityfree.ps1
 tests/                     node:test suites (T-01 .. T-22)
 docs/                      report chapters, diagram sources (.mmd/.svg), evidence, AI log
 AGENTS.md                  rules for AI coding assistants working on this repository

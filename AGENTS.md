@@ -30,6 +30,7 @@ node tools/serve.mjs          # preview on http://localhost:4173/
 node --test tests/            # all tests must pass before a commit
 node tools/browser-check.mjs http://localhost:4173     # real browser (Edge/Chrome via DevTools protocol)
 node tools/build-docs.mjs     # submission/ PDFs (needs a clean git tree for a clean report)
+powershell -ExecutionPolicy Bypass -File tools/upload-infinityfree.ps1 -User if0_XXXXXXXX   # FTP upload of dist/; the OWNER types the password at the prompt
 ```
 
 ## Workflow expected from an assistant
