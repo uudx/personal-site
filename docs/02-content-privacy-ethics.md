@@ -33,7 +33,7 @@ All text lives in `src/content/kk.json`, `ru.json` and `en.json`; their structur
 | Achievements, activities, hobbies | public if true and verifiable | the student decides; no certificates or documents attached |
 | Projects and links | public only when safe | external links must be https; private repositories are not linked |
 | Plans for study and career | public | chosen by the student |
-| E-mail address | public with protection | not written in the HTML; stored base64-encoded and shown only after a click; a dedicated address is recommended; the student chose their personal Gmail address and accepts the spam risk |
+| E-mail address | public with protection | not written in the HTML; stored base64-encoded and shown only after a click; a dedicated address is recommended; the student chose their personal Gmail address and accepts the spam risk; the same address is the author of every commit in the public GitHub repository, so it cannot be hidden from someone who reads the history |
 | Social or professional profiles | public | the student added their GitHub profile `https://github.com/uudx` (profile page only; no repository is linked as a project); configured in `site.config.json`, https only |
 | Phone number | **omitted** | not needed; test `T-11` fails if a phone-like number appears |
 | Home address, exact location | **omitted** | only the city of the school or university may appear |

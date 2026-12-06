@@ -17,7 +17,9 @@ The contact form creates a mail draft in the visitor's mail program instead of s
 
 ### Repository and hosting: what GitHub is used for
 
-On 2026-12-07 the student asked to "launch through GitHub". The assignment separates the two roles: the **repository** may be on GitHub (or on a vibe-coding platform) and is submitted as `02_Source`; the **website** must be published on **InfinityFree** with a free InfinityFree subdomain over HTTPS (task 8: "Use InfinityFree hosting and a free InfinityFree subdomain"). The assistant therefore publishes the source code on GitHub and does **not** use GitHub Pages for the submitted address; the public URL in `04_Demo.txt` is the InfinityFree one. The reasoning is recorded in exchange E-09.
+On 2026-12-07 the student asked to "launch through GitHub". The assignment separates the two roles: the **repository** may be on GitHub (or on a vibe-coding platform) and is submitted as `02_Source`; the **website** must be published on **InfinityFree** with a free InfinityFree subdomain over HTTPS (task 8: "Use InfinityFree hosting and a free InfinityFree subdomain"). The assistant therefore published the source code on GitHub and does **not** use GitHub Pages for the submitted address; the public URL in `04_Demo.txt` is the InfinityFree one. The reasoning is recorded in exchange E-09.
+
+The repository is public: <https://github.com/uudx/personal-site> (default branch `main`, uploaded on 2026-12-07 at 02:51 local time, exchange E-10). The local commit hash and the hash of `main` on GitHub were compared with `git ls-remote` and are identical. The repository link on the cover page and in `04_Demo.txt` is read by `tools/build-docs.mjs` from the `origin` remote, so it cannot be mistyped. The author field of every commit is the student's public e-mail address, the same one the Contact page shows after a click.
 
 ## 8.3 Deployment checklist (done by the student)
 

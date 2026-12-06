@@ -15,8 +15,8 @@
 
 ### What an "exchange" is in this project
 
-The assignment asks for at least six prompt/response exchanges. In this session the student typed **only five messages**
-(E-01 to E-04 and E-09, copied word for word, including the spelling mistakes) and clicked two suggested answers (the branch name in E-01
+The assignment asks for at least six prompt/response exchanges. In this session the student typed **only six messages**
+(E-01 to E-04, E-09 and E-10, copied word for word, including the spelling mistakes) and clicked two suggested answers (the branch name in E-01
 and "Пришлю факты" in E-09). The rest of the work is the assistant acting on its
 own inside the same run, and a few of those actions are real prompt/response pairs of a different kind:
 
@@ -26,6 +26,7 @@ own inside the same run, and a few of those actions are real prompt/response pai
   complete list of ten findings is the response.
 * **E-08** is a suggestion that was **rejected**: a tool call that was blocked by the permission system and was not repeated.
 * **E-09** is the student's message of 2026-12-07 with the personal facts and the request to launch through GitHub, and what the assistant did with it (including where it had to say "no" to a request because the assignment says otherwise).
+* **E-10** is the student's permission to create the GitHub repository and upload the code, the tool calls that did it, a push that was rejected at the first attempt, and the check that proved the result.
 
 Nothing in this folder was invented to reach the number six. Where the "prompt" is not typed by the student, the file says so.
 The student is the author of the idea (one site, three languages, own facts), the assistant is the author of the code; see
@@ -44,6 +45,7 @@ section 4 and the student's declaration at the end.
 | E-07 | agentic review | built-in review skill | review of `build.mjs src tools tests`, high effort | 10 findings: 9 accepted, 1 partly applied |
 | E-08 | rejected suggestion | tool call | load axe-core from a CDN to audit accessibility | **rejected** by the permission system; replaced by an own audit |
 | E-09 | student prompt (next day) | student | personal facts for the site, and "let's launch through GitHub" | facts accepted and written in three languages; GitHub used for the repository only, hosting stays InfinityFree as the assignment requires |
+| E-10 | student prompt (sent mid-run) | student | "I have logged in, you can create and upload" | accepted: public repository created, code pushed and verified (commit hash compared on both sides); first push rejected, second accepted |
 
 ## 3. Accepted, corrected and rejected suggestions (assignment T7)
 

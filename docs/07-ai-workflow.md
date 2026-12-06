@@ -1,6 +1,6 @@
 # 7. AI-assisted workflow (Task 7)
 
-The full prompts, complete responses and evaluations are in **`03_AI_Evidence.pdf`** (exchanges E-01 to E-09). This chapter summarises how the
+The full prompts, complete responses and evaluations are in **`03_AI_Evidence.pdf`** (exchanges E-01 to E-10). This chapter summarises how the
 assistant was used and what the student, and the tests, did about it.
 
 ## 7.1 Platform and way of working
@@ -10,7 +10,7 @@ assistant was used and what the student, and the tests, did about it.
 | Vibe-coding platform | Claude Code (Anthropic), Claude desktop app, "Code" tab |
 | Model | Claude Sonnet 5.5 (`claude-sonnet-5-5`) |
 | Mode | one agentic session: the assistant reads the assignment, plans, writes files, runs the build and the tests, drives a real browser and commits |
-| Student's input | the assignment PDF, a scope example, the name, a portrait photograph, short messages (E-01 to E-04) and, on 2026-12-07, the personal facts (E-09) |
+| Student's input | the assignment PDF, a scope example, the name, a portrait photograph, short messages (E-01 to E-04) and, on 2026-12-07, the personal facts (E-09) and the permission to create the GitHub repository (E-10) |
 | Date | 2026-12-06 19:31 UTC onwards (the session ran past midnight local time and continued on 2026-12-07) |
 
 ## 7.2 The loop that was used
@@ -65,6 +65,6 @@ The student should read it, open the files, change something small (for example 
 
 ## 7.7 Honest limits of this evidence
 
-* The student typed five messages (E-01 to E-04 and E-09) and clicked two suggested answers. The remaining exchanges are the assistant's own debugging steps, a review, and a refused action, quoted from the session record.
+* The student typed six messages (E-01 to E-04, E-09 and E-10) and clicked two suggested answers. The remaining exchanges are the assistant's own debugging steps, a review, and a refused action, quoted from the session record.
 * Everything is quoted from the transcript of one session. No exchange from another chat tool is included, and none was invented.
-* The conversation goes on (publishing the repository, deployment, fixing what the peer test finds); append further exchanges as `docs/ai-log/E-10-*.md`, etc., and rebuild the PDFs.
+* The conversation goes on (deployment to InfinityFree, fixing what the peer test finds); append further exchanges as `docs/ai-log/E-11-*.md`, etc., and rebuild the PDFs.
