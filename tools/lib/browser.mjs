@@ -113,8 +113,40 @@ export async function launch() {
         listeners.add(listener);
       });
 
+    // Console errors/warnings, uncaught exceptions and browser log entries (CSP violations show up here).
+    const issues = [];
+    await call('Log.enable');
+    listeners.add((msg) => {
+      if (msg.sessionId !== sessionId) return;
+      if (msg.method === 'Runtime.consoleAPICalled' && ['error', 'warning'].includes(msg.params.type)) {
+        issues.push(`console.${msg.params.type}: ${msg.params.args.map((a) => a.value ?? a.description ?? '').join(' ')}`);
+      } else if (msg.method === 'Runtime.exceptionThrown') {
+        issues.push(`exception: ${msg.params.exceptionDetails.exception?.description || msg.params.exceptionDetails.text}`);
+      } else if (msg.method === 'Log.entryAdded' && ['error', 'warning'].includes(msg.params.entry.level)) {
+        issues.push(`log.${msg.params.entry.level}: ${msg.params.entry.text} ${msg.params.entry.url || ''}`.trim());
+      }
+    });
+    const keys = { Tab: 9, Enter: 13, Escape: 27 };
+
     return {
+      issues,
+      async press(key) {
+        for (const type of ['rawKeyDown', 'keyUp']) {
+          await call('Input.dispatchKeyEvent', { type, key, code: key, windowsVirtualKeyCode: keys[key], nativeVirtualKeyCode: keys[key] });
+        }
+        await sleep(80);
+      },
+      /** Real (trusted) mouse click at the centre of the first element matching the selector. */
+      async click(selector) {
+        const box = await this.eval(`(() => { const e = document.querySelector(${JSON.stringify(selector)}); if (!e) return null; e.scrollIntoView({block:'center'}); const r = e.getBoundingClientRect(); return { x: r.x + r.width / 2, y: r.y + r.height / 2 }; })()`);
+        if (!box) throw new Error(`click: no element ${selector}`);
+        await call('Input.dispatchMouseEvent', { type: 'mouseMoved', x: box.x, y: box.y });
+        await call('Input.dispatchMouseEvent', { type: 'mousePressed', x: box.x, y: box.y, button: 'left', clickCount: 1 });
+        await call('Input.dispatchMouseEvent', { type: 'mouseReleased', x: box.x, y: box.y, button: 'left', clickCount: 1 });
+        await sleep(150);
+      },
       async goto(url) {
+        issues.length = 0;
         const loaded = waitFor('Page.loadEventFired');
         const nav = await call('Page.navigate', { url });
         if (nav.errorText) throw new Error(`${url}: ${nav.errorText}`);
