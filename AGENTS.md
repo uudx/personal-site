@@ -45,6 +45,7 @@ node tools/build-docs.mjs     # submission/ PDFs (needs a clean git tree for a c
 * Windows PowerShell 5.1: `Set-Content -Encoding utf8` writes a **byte-order mark** and breaks JSON (incident E-05). Write files with the editor tool, or use .NET `WriteAllText` with `UTF8Encoding($false)`.
 * PowerShell 5.1 turns stderr of native commands into fake errors (git line-ending warnings give a non-zero exit although the command worked). Check the real result instead of the exit code.
 * Line endings are normalised by `.gitattributes` (`eol=lf`).
+* The local branch is `feat/personal-site`, the GitHub default branch is `main`. A bare `git push` refuses (different names), so push with `git push origin feat/personal-site:main`. The first push of 2026-12-07 was rejected once by the credential manager and accepted on the second try (incident E-10); if it keeps failing, the owner runs the push in their own terminal. Never paste a token into the chat or into a file.
 * Escape sequences like `﻿` typed through some editors are silently turned into the literal character; use `\p{Cf}` or a named constant.
 
 ## Style
