@@ -1,0 +1,23 @@
+# Apache configuration for InfinityFree (free hosting).
+# Keep this file conservative: a directive the host does not allow causes HTTP 500.
+# If the site ever shows "500 Internal Server Error", delete this file - the pages also
+# carry a Content-Security-Policy <meta> tag, so protection does not depend on it.
+
+AddDefaultCharset UTF-8
+DirectoryIndex index.html
+ErrorDocument 404 /404.html
+
+<IfModule mod_headers.c>
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set X-Frame-Options "DENY"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+  Header always set Permissions-Policy "camera=(), microphone=(), geolocation=(), payment=(), usb=()"
+  Header always set Content-Security-Policy "{{CSP}}"
+</IfModule>
+
+# Optional HTTPS redirect. Enable ONLY after confirming that https:// works for your
+# subdomain; a wrong rule behind a proxy can cause a redirect loop.
+# RewriteEngine On
+# RewriteCond %{HTTPS} !=on
+# RewriteCond %{HTTP:X-Forwarded-Proto} !https
+# RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]

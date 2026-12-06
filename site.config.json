@@ -1,0 +1,16 @@
+{
+  "siteUrl": "",
+  "defaultLanguage": "kk",
+  "languages": [
+    { "code": "kk", "label": "Қазақша", "short": "KK", "locale": "kk_KZ" },
+    { "code": "ru", "label": "Русский", "short": "RU", "locale": "ru_RU" },
+    { "code": "en", "label": "English", "short": "EN", "locale": "en_US" }
+  ],
+  "pages": ["home", "education", "learning", "beyond", "projects", "plans", "contact"],
+  "contact": {
+    "emailUser": "TODO.mailbox",
+    "emailDomain": "example.com",
+    "links": []
+  },
+  "photo": { "file": "portrait.jpg", "width": 480, "height": 600 }
+}
